@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:07,540
+I love this part of a design implementation when you start getting confused whether you're looking at the design or the implementation in code.
+
+2
+00:00:07,540 --> 00:00:09,720
+And that right here does it to me.
+
+3
+00:00:09,720 --> 00:00:13,720
+I can't tell for sure this is the code, but it actually is the code.
+
+4
+00:00:13,720 --> 00:00:17,440
+This is the browser,,,,,,,,,, and this is what the design looks like.
+
+5
+00:00:17,440 --> 00:00:23,840
+So you know what, we're going to do another of these screenshots overlay tests now for this desktop screen size.
+
+6
+00:00:23,840 --> 00:00:29,780
+Let me just make sure that the interface scale is set to default, 100%.
+
+7
+00:00:29,780 --> 00:00:32,240
+And I will do the same for the browser.
+
+8
+00:00:32,240 --> 00:00:36,260
+I'm going to put the cursor on the Tailwind logo, because why not?
+
+9
+00:00:36,260 --> 00:00:39,440
+We're going to take a screenshot of the whole thing.
+
+10
+00:00:39,440 --> 00:00:47,560
+And in the browser, we'll open Perfect Pixel Chrome extension and drop that image that we have just taken.
+
+11
+00:00:47,560 --> 00:00:49,140
+I am not tricking you.
+
+12
+00:00:49,140 --> 00:00:52,400
+This is the photo we've literally just taken in Figma.
+
+13
+00:00:52,400 --> 00:00:58,660
+And so let's try overlay over the design and see how close we are.
+
+14
+00:01:06,260 --> 00:01:07,260
+Perfect.
+
+15
+00:01:07,260 --> 00:01:10,600
+Look at this.
+
+16
+00:01:10,600 --> 00:01:11,600
+Well done.
+
+17
+00:01:11,600 --> 00:01:13,760
+That said, we still have a lot more to do.
+
+18
+00:01:13,760 --> 00:01:18,260
+So please get up, go take a break, drink some water, and I will see you in the next section.
+

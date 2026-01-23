@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:03,120
+We've handled the hover and focus tiles for the content section.
+
+2
+00:00:03,120 --> 00:00:06,760
+Now we're going to do exactly the same, but for the logo tiles.
+
+3
+00:00:06,760 --> 00:00:10,100
+Once again, use the Figma document to be as precise as possible.
+
+4
+00:00:10,100 --> 00:00:12,680
+Here are the hover states and the focus states.
+
+5
+00:00:12,680 --> 00:00:17,480
+And feel free to play around with what's not communicated on this static design file,
+
+6
+00:00:17,480 --> 00:00:21,780
+like for example the transition on the rotation of the tile.
+
+7
+00:00:21,780 --> 00:00:23,240
+Have fun and I'll see you on the other side.
+

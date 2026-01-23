@@ -1,0 +1,108 @@
+1
+00:00:00,000 --> 00:00:06,620
+In this art-directed grid, the logo tiles have been specifically placed in specific cells,
+
+2
+00:00:06,620 --> 00:00:10,880
+and we need to create some sort of coordinate system to be able to recreate this custom
+
+3
+00:00:10,880 --> 00:00:11,880
+placement.
+
+4
+00:00:11,880 --> 00:00:17,060
+The CSS grid lines that we can turn on with the dev tools happens to be an excellent coordinate
+
+5
+00:00:17,060 --> 00:00:18,060
+system.
+
+6
+00:00:18,060 --> 00:00:24,680
+As you can see, we have column lines named 1, 2, 3, 4, 5, 6, and then row lines 1, 2, 3,
+
+7
+00:00:24,680 --> 00:00:27,080
+4, 5, 6, 7.
+
+8
+00:00:27,080 --> 00:00:32,280
+Those row and columns are going to help us generate Tailwind styles to place the elements exactly
+
+9
+00:00:32,280 --> 00:00:34,160
+where we want inside the grid.
+
+10
+00:00:34,160 --> 00:00:38,620
+And that's really useful because if we take the top left of each tile, let's for example
+
+11
+00:00:38,620 --> 00:00:44,100
+take the Tailwind CSS style, you can see that it starts at the second column line and the
+
+12
+00:00:44,100 --> 00:00:45,580
+third row line.
+
+13
+00:00:45,580 --> 00:00:50,360
+And if I take TypeScript, it's going to be the third column line and the sixth row line.
+
+14
+00:00:50,360 --> 00:00:55,300
+By following this approach, we could assign a row and column number value to each logo
+
+15
+00:00:55,300 --> 00:00:59,180
+tile in the logos array where it's already defined in JavaScript.
+
+16
+00:00:59,180 --> 00:01:04,800
+So Remix for example would be 1, 1 because it's the first column and first row.
+
+17
+00:01:04,800 --> 00:01:08,860
+Tailwind here would be 1, 2, 3, 1, 2, 3.
+
+18
+00:01:08,860 --> 00:01:10,220
+So 3 and 3.
+
+19
+00:01:15,580 --> 00:01:25,300
+I'm going to add a column and a row property to each logo.
+
+20
+00:01:25,300 --> 00:01:29,860
+And then have a number that represents the top left coordinates of the grid lines.
+
+21
+00:01:29,860 --> 00:01:31,640
+Now, there are a lot of logos.
+
+22
+00:01:31,640 --> 00:01:32,640
+There are 17, I believe.
+
+23
+00:01:32,640 --> 00:01:38,180
+So if you get the hang of it and after 3 or 4 you get bored, you can check the div tab
+
+24
+00:01:38,180 --> 00:01:39,960
+and go and grab the coordinates in the solution.
+
+25
+00:01:39,960 --> 00:01:45,460
+I don't necessarily want you to manually type all 17 coordinates, but it's important
+
+26
+00:01:45,460 --> 00:01:50,100
+that you get the hang of it and understand how these numbers are found out.
+
+27
+00:01:50,100 --> 00:01:53,060
+And then once you get the hang of it, just go and copy the results.
+

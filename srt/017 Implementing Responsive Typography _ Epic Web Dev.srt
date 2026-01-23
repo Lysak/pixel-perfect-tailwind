@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:03,680
+In this first step you're going to focus on the responsive typography only.
+
+2
+00:00:03,680 --> 00:00:07,440
+So right now if I make the screen wider you can see that the typography,
+
+3
+00:00:07,440 --> 00:00:12,560
+the epic stack and the intro paragraph never change, they're always exactly the same.
+
+4
+00:00:12,560 --> 00:00:14,960
+If we compare this to the design you can see that
+
+5
+00:00:14,960 --> 00:00:20,960
+the font size here 36 pixel is not the same that here at the small breakpoint and so on.
+
+6
+00:00:20,960 --> 00:00:24,480
+We are not going to worry about the spacing between elements,
+
+7
+00:00:24,480 --> 00:00:30,080
+we literally just want to focus on the font sizes for the heading tag and the intro paragraph.
+
+8
+00:00:30,080 --> 00:00:34,000
+So make sure that the adjustments are made for every breakpoint
+
+9
+00:00:34,000 --> 00:00:37,120
+so that it matches the design as closely as possible.
+

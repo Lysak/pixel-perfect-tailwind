@@ -1,0 +1,212 @@
+1
+00:00:00,000 --> 00:00:04,200
+Okay, this is the last video where I have the code and the design side by side.
+
+2
+00:00:04,200 --> 00:00:07,660
+From the next video, because we're working on the larger screen sizes,
+
+3
+00:00:07,660 --> 00:00:12,420
+we're going to have one screen for the code and one screen for the UI and switch back and forth.
+
+4
+00:00:12,420 --> 00:00:19,680
+So the second internal layout container is where I want to switch to a two-column layout at the XL breakpoint.
+
+5
+00:00:19,680 --> 00:00:26,280
+And so here at the XL breakpoint, we are already using grid and I will simply have two columns.
+
+6
+00:00:26,280 --> 00:00:33,420
+But if I had grid calls to the default Tailwind utility and I make the screen bigger here,
+
+7
+00:00:33,420 --> 00:00:37,300
+this will indeed work, but it doesn't really achieve what we want.
+
+8
+00:00:37,300 --> 00:00:42,080
+Let me turn on the grid lines and the obvious first problem is the content here is on the left,
+
+9
+00:00:42,080 --> 00:00:46,160
+but you can see that both grid columns have the exact same width.
+
+10
+00:00:46,160 --> 00:00:49,520
+And this is by design how Tailwind's default grid classes work.
+
+11
+00:00:49,520 --> 00:00:54,480
+So if I hover here, you can see that we have this repeat2 for two columns,
+
+12
+00:00:54,480 --> 00:00:57,600
+and then it's a min max from 0 to 1fr.
+
+13
+00:00:57,600 --> 00:01:03,280
+So use the minimum or maximum space between 0 being the minimum and 1fr,
+
+14
+00:01:03,280 --> 00:01:06,720
+one fraction of what's left per each repeated instance.
+
+15
+00:01:06,720 --> 00:01:08,320
+In the case here, that's 2.
+
+16
+00:01:08,320 --> 00:01:13,680
+So if I had grid calls 7, it will generate the same but repeat 7 times.
+
+17
+00:01:13,680 --> 00:01:16,160
+So we don't want equal value columns.
+
+18
+00:01:16,160 --> 00:01:21,600
+Remember, we want ones to be autosized and ones to take the rest of the space with one fraction unit.
+
+19
+00:01:21,600 --> 00:01:25,840
+So I can have square brackets here and go auto for the first one.
+
+20
+00:01:25,840 --> 00:01:30,800
+And then we need a space, but the spaces in arbitrary values are replaced with underscore
+
+21
+00:01:30,800 --> 00:01:34,000
+because a space would be perceived as a class delimiter.
+
+22
+00:01:34,000 --> 00:01:38,720
+So here we have underscore, this will be replaced by a space when Tailwind generates the styles.
+
+23
+00:01:38,720 --> 00:01:41,120
+The second we want is 1fr.
+
+24
+00:01:41,120 --> 00:01:44,640
+So if I hover over this now, we're going to create two columns,
+
+25
+00:01:44,640 --> 00:01:47,280
+auto and then 1fr, just like we want.
+
+26
+00:01:48,160 --> 00:01:52,880
+The first column is autosized and then the rest is taken by the second column.
+
+27
+00:01:52,880 --> 00:01:55,040
+But now we want to invert both.
+
+28
+00:01:55,040 --> 00:01:56,400
+And this is actually pretty easy.
+
+29
+00:01:56,400 --> 00:02:02,560
+We can change as said here the order of the first grid child, which is this content section.
+
+30
+00:02:02,560 --> 00:02:06,640
+And so here I can go XL order 2.
+
+31
+00:02:06,640 --> 00:02:09,840
+So it's going to take the second cell.
+
+32
+00:02:09,840 --> 00:02:14,960
+And by doing this, we've achieved this inversion that we wanted with the tiles on the left,
+
+33
+00:02:14,960 --> 00:02:18,800
+autosized, and then the content section taking the rest of the space.
+
+34
+00:02:18,800 --> 00:02:24,400
+And I almost forgot, remember how we said that the gap was increasing to 96 at the XL breakpoint
+
+35
+00:02:26,400 --> 00:02:28,560
+and then the gap was increasing to 24.
+
+36
+00:02:28,560 --> 00:02:32,960
+This is the gap here from 12 to 16 on the layout container.
+
+37
+00:02:32,960 --> 00:02:36,320
+And at the XL breakpoint, we want to go with gap 24.
+
+38
+00:02:37,120 --> 00:02:38,000
+Like this.
+
+39
+00:02:38,000 --> 00:02:38,320
+Nice.
+
+40
+00:02:38,800 --> 00:02:42,560
+And while we're here, we'll also left align the content here.
+
+41
+00:02:42,560 --> 00:02:46,880
+As you can see on the design, it moves to left align instead of center align.
+
+42
+00:02:46,880 --> 00:02:49,280
+And to do that, we're going to need to do two things.
+
+43
+00:02:49,280 --> 00:02:55,760
+We're going to switch this items center to an XL items start.
+
+44
+00:02:55,760 --> 00:02:58,640
+So that's going to left align the children containers.
+
+45
+00:02:58,640 --> 00:03:02,400
+But remember, we still have this text centering that we had set.
+
+46
+00:03:02,400 --> 00:03:05,200
+And I'm referring to this text center class.
+
+47
+00:03:05,200 --> 00:03:08,320
+So at the XL, we also want to do text left.
+
+48
+00:03:08,960 --> 00:03:13,600
+And with that, this is definitely not looking anything like the design at this point.
+
+49
+00:03:13,600 --> 00:03:19,040
+But on the next and last step of this exercise, we're going to change our flex wrapping series
+
+50
+00:03:19,040 --> 00:03:24,160
+of tiles to a grid to prepare for this beautiful design that will come in the next section.
+
+51
+00:03:24,160 --> 00:03:27,040
+Alright, let's jump in the last part of this exercise.
+
+52
+00:03:27,040 --> 00:03:30,160
+It's a quick one, but it's going to set us up for the rest of this workshop.
+
+53
+00:03:30,160 --> 00:03:30,900
+
+

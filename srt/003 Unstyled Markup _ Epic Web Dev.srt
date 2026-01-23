@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:03,540
+Our first step is going to write the semantic markup for the Epic Stack homepage.
+
+2
+00:00:03,540 --> 00:00:07,240
+This is our starting point, so we have an existing VIT app running,
+
+3
+00:00:07,240 --> 00:00:10,440
+and we're going to write our markup in the app.tsx file.
+
+4
+00:00:10,440 --> 00:00:14,880
+You're going to look at the Figma file and work out the sort of markup that is needed for the page.
+
+5
+00:00:14,880 --> 00:00:19,920
+Just know that there are assets existing for the logo here and all the logos in the tiles below.
+
+6
+00:00:19,920 --> 00:00:26,120
+Those can be imported from the logos.tsx file, which is looking like this with the Epic Stack logo exported,
+
+7
+00:00:26,120 --> 00:00:29,520
+and then all the logos for the different parts of the Epic Stack.
+
+8
+00:00:29,520 --> 00:00:34,340
+So, you're going to replace this placeholder paragraph and instead write the markup that makes sense.
+
+9
+00:00:34,340 --> 00:00:35,340
+Good luck!
+

@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:03,640
+Now that our content section is looking awesome, let's pivot to the logo tiles.
+
+2
+00:00:03,640 --> 00:00:09,180
+And once again, here you're going to do your best to recreate this design as closely as possible.
+
+3
+00:00:09,180 --> 00:00:14,860
+So you're going to need to pay attention to elements width, the gap between elements, etc.
+
+4
+00:00:14,860 --> 00:00:26,500
+Make sure that you notice that just like we did for the content section with a max width container, it does appear like the logo list also has some sort of max width container.
+
+5
+00:00:26,500 --> 00:00:30,300
+It doesn't flow all the way to the left and right as the container grows.
+
+6
+00:00:30,300 --> 00:00:35,420
+So pay attention to this, try your best, and I will see you for the solution.
+
+7
+00:00:35,420 --> 00:00:36,420
+Good luck.
+

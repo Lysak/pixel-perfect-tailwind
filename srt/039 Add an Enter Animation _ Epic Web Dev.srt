@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:04,380
+Remember, none of what we're doing here is present on the design in the Figma file.
+
+2
+00:00:04,480 --> 00:00:08,700
+This is purely delight on top that we're going to wow the designers with.
+
+3
+00:00:09,400 --> 00:00:13,280
+In this first exercise, we're going to focus on the content section here,
+
+4
+00:00:13,280 --> 00:00:19,980
+and we're going to create a slide up enter animation effect where the elements fade in while sliding up a little bit,
+
+5
+00:00:20,160 --> 00:00:22,040
+and we're going to add a staggered delay.
+
+6
+00:00:22,480 --> 00:00:26,500
+So the logo will slide up first, and then the epic stack title,
+
+7
+00:00:26,500 --> 00:00:30,520
+and then the paragraph with maybe about half a second delay or something like this.
+
+8
+00:00:30,800 --> 00:00:35,420
+So your job is to define a slide up keyframe animation in the Tailwind config,
+
+9
+00:00:35,720 --> 00:00:39,500
+and then define an animation that consumes that slide up keyframe.
+
+10
+00:00:39,500 --> 00:00:44,580
+So it's going to create an animate slide up utility that you can use on any element in the markup.
+
+11
+00:00:44,860 --> 00:00:47,240
+So try to get that working first, and if you do,
+
+12
+00:00:47,480 --> 00:00:51,800
+then you're going to add an animation delay on the heading tag and on the paragraph below.
+
+13
+00:00:51,800 --> 00:00:54,660
+This might all sound complicated, but I'm sure you've got this.
+
+14
+00:00:54,940 --> 00:00:58,160
+Make sure you read up on the refresher in the workshop documentation
+
+15
+00:00:58,160 --> 00:01:03,380
+to remind yourself or learn how to define keyframe animations and animations in CSS,
+
+16
+00:01:03,580 --> 00:01:06,800
+but also in the Tailwind config, and then I'm sure you're going to work it out.
+
+17
+00:01:07,080 --> 00:01:07,560
+Good luck!
+

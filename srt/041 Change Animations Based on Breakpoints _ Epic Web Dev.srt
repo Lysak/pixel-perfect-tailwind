@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:04,040
+In this next exercise, we want to do responsive adjustment to our animations,
+
+2
+00:00:04,040 --> 00:00:09,800
+and this is precisely why we had to cover the animation field mode backwards thing on the step before.
+
+3
+00:00:09,800 --> 00:00:13,580
+So as of now, the animation goes up with slide top,
+
+4
+00:00:13,580 --> 00:00:19,320
+and what we want to do is at the Excel breakpoint, when the grid goes two columns,
+
+5
+00:00:19,320 --> 00:00:22,300
+we want the animation to slide to the left instead.
+
+6
+00:00:22,300 --> 00:00:26,780
+So start offset from the right, and slide to the left instead of from the top,
+
+7
+00:00:26,780 --> 00:00:28,460
+which they are currently doing.
+
+8
+00:00:28,460 --> 00:00:31,620
+So you're going to define another keyframe called slide left,
+
+9
+00:00:31,620 --> 00:00:33,880
+and then apply it at the Excel breakpoint.
+
+10
+00:00:33,880 --> 00:00:37,280
+You know everything you should be doing because this is the exact same procedure.
+
+11
+00:00:37,280 --> 00:00:39,060
+Good luck, and I'll see you on the other end.
+

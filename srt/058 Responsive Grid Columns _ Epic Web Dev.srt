@@ -1,0 +1,164 @@
+1
+00:00:00,000 --> 00:00:06,900
+So down here we have defined the column start, the row start, the row span, but we still only have one column.
+
+2
+00:00:06,900 --> 00:00:09,100
+And what we want to do is have two columns.
+
+3
+00:00:09,100 --> 00:00:39,100
+So if I went Excel grid calls 2, this would create two columns, but it's going to create two equal width columns because of the default tail.
+
+4
+00:00:39,100 --> 00:00:49,100
+This is still not going to look great because the auto is being completely stretched from our paragraph here that wants to take as much space as it can.
+
+5
+00:00:49,100 --> 00:00:55,100
+And so the last thing we need to do is make this paragraph span across two columns.
+
+6
+00:00:55,100 --> 00:01:00,100
+As you can see here, it spans from below the logo and the heading.
+
+7
+00:01:00,100 --> 00:01:05,100
+So we're going to go with call span 2 to make it span across both columns.
+
+8
+00:01:05,100 --> 00:01:09,100
+So this will happen on the paragraph tag. So all the way down here.
+
+9
+00:01:09,100 --> 00:01:14,100
+Let's add another line or although it's not animation.
+
+10
+00:01:14,100 --> 00:01:15,100
+Let's add another line here.
+
+11
+00:01:15,100 --> 00:01:16,100
+I'm going to click it up here.
+
+12
+00:01:16,100 --> 00:01:17,100
+Excel call span 2.
+
+13
+00:01:17,100 --> 00:01:20,100
+And that should drastically improve the situation.
+
+14
+00:01:20,100 --> 00:01:23,100
+Hey, that is much better.
+
+15
+00:01:23,100 --> 00:01:31,100
+We still have a problem here where the paragraph text is going to keep stretching the second column of this grid.
+
+16
+00:01:31,100 --> 00:01:34,100
+So if that text was longer, I'm adding some characters.
+
+17
+00:01:34,100 --> 00:01:39,100
+We would stretch and stretch and stretch until we reach the edges of the viewport.
+
+18
+00:01:39,100 --> 00:01:44,100
+And if I was zooming out, you can see that our grid will start to really look ridiculous.
+
+19
+00:01:44,100 --> 00:01:49,100
+So what we want to do, let me refresh that to get the text back.
+
+20
+00:01:49,100 --> 00:01:51,100
+Ooh, and these colors I don't like too much.
+
+21
+00:01:51,100 --> 00:01:52,100
+Yep, I like that.
+
+22
+00:01:52,100 --> 00:01:56,100
+So what we want to do is have a max width container on the parent grid.
+
+23
+00:01:56,100 --> 00:02:03,100
+So this is going to stop growing eventually at a decent size that we define.
+
+24
+00:02:03,100 --> 00:02:08,100
+And while I go back up, let me remove the comments for the things that we've done.
+
+25
+00:02:08,100 --> 00:02:11,100
+I believe that we have done all of this.
+
+26
+00:02:11,100 --> 00:02:14,100
+Logo tile and the first row and coordinate.
+
+27
+00:02:14,100 --> 00:02:17,100
+Oh, we have not done the gap coordination.
+
+28
+00:02:17,100 --> 00:02:20,100
+You've probably seen this as you're watching this video.
+
+29
+00:02:20,100 --> 00:02:24,100
+And what we haven't done here is the gap horizontally between here.
+
+30
+00:02:24,100 --> 00:02:30,100
+The vertical gap is taken care of because we are using subgrid and the parent rows are dictating the spacing.
+
+31
+00:02:30,100 --> 00:02:35,100
+But we need to have this gap 4 here on the two columns grid
+
+32
+00:03:00,100 --> 00:03:01,100
+So this is the gap.
+
+33
+00:03:01,100 --> 00:03:03,100
+Obviously the alignment is wrong, but we'll fix that in the next lesson.
+
+34
+00:03:03,100 --> 00:03:05,100
+But let's put the max width container here for now to wrap up this segment.
+
+35
+00:03:30,100 --> 00:03:34,100
+So this is going to prevent the text from going on and on and on and stretch the grid.
+
+36
+00:03:34,100 --> 00:03:38,100
+It's going to stay at a maximum of max width 7xl.
+
+37
+00:03:38,100 --> 00:03:40,100
+And this is starting to look super nice.
+
+38
+00:03:40,100 --> 00:03:47,100
+Alright, we got one more step where we're going to take care of the placement of each element of the content section within their cells.
+
+39
+00:03:47,100 --> 00:03:49,100
+And after that, things are going to look seriously good.
+
+40
+00:03:49,100 --> 00:03:50,100
+Seriously good.
+
+41
+00:03:50,100 --> 00:03:51,100
+Seriously good.
+

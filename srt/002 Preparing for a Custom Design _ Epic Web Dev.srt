@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:03,760
+Before we put our designer hat on and start building this application,
+
+2
+00:00:03,760 --> 00:00:07,040
+we need to do a bit of setup to make sure we start off the right foot.
+
+3
+00:00:07,040 --> 00:00:10,000
+Let's take a look at the Figma design file and I'll show you what I mean.
+
+4
+00:00:10,000 --> 00:00:14,960
+Alright, so this is the file that we've got given and we're tasked to convert to a Tailwind website.
+
+5
+00:00:14,960 --> 00:00:18,560
+As you can see, there are multiple screen sizes, five of them here,
+
+6
+00:00:18,560 --> 00:00:20,720
+which represents different breakpoints.
+
+7
+00:00:20,720 --> 00:00:25,920
+And then it looks like the designers also provided information about colors, typography,
+
+8
+00:00:25,920 --> 00:00:28,160
+and also some interaction states.
+
+9
+00:00:28,160 --> 00:00:30,640
+So in this first exercise, we're going to do two things.
+
+10
+00:00:30,640 --> 00:00:34,080
+We're going to make sure that we can support these colors and typographies
+
+11
+00:00:34,080 --> 00:00:35,920
+that are presented in the Figma file.
+
+12
+00:00:35,920 --> 00:00:40,640
+But even before this, we want to be thinking about the HTML structure of the element.
+
+13
+00:00:40,640 --> 00:00:44,720
+So to me, this is an H1 headline, for example.
+
+14
+00:00:44,720 --> 00:00:48,960
+That is clearly a list of items, so maybe an unordered list.
+
+15
+00:00:48,960 --> 00:00:52,240
+And that's why in this first exercise, we're going to spend a little bit of time
+
+16
+00:00:52,240 --> 00:00:57,760
+thinking of the HTML semantics for this project before we start implementing the design.
+
+17
+00:00:57,760 --> 00:01:01,520
+I hope you have fun with this and I'll see you on the other side of this first exercise.
+

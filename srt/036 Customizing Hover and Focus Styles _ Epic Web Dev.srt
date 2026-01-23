@@ -1,0 +1,140 @@
+1
+00:00:00,000 --> 00:00:04,720
+All right, let's do this. And as a reminder, right now, if I hover over the tiles, nothing at all
+
+2
+00:00:04,720 --> 00:00:10,560
+happens and the focus tiles are the default ones. So let's start with the hover style. So remember,
+
+3
+00:00:10,560 --> 00:00:16,080
+the background color is this highlight at 7% opacity. And besides the obvious rotation here,
+
+4
+00:00:16,080 --> 00:00:22,720
+it looks like the background is a little bit more intense. Yep, 10%. So on hover, we want to rotate
+
+5
+00:00:22,720 --> 00:00:30,480
+the tile by 6 degrees, and we want to change the opacity to 10%. I'll scroll down to the individual
+
+6
+00:00:30,480 --> 00:00:37,840
+logo tile anchor tag right there. And so we have this bg highlight 7%. And then on hover, we want to
+
+7
+00:00:37,840 --> 00:00:45,200
+go bg highlight. And this time we don't have to go arbitrary value because 10% is one of the possible
+
+8
+00:00:45,200 --> 00:00:51,120
+values out of the box. So if I save that, we should just see a slight increase in the background color
+
+9
+00:00:51,120 --> 00:00:56,560
+on hover. And sure enough, we do. This is a good start. So the next thing we're going to do is the
+
+10
+00:00:56,560 --> 00:01:05,040
+rotation by 6 degrees, also on hover. Let's do that here, hover. We want to rotate the element by 6 degrees.
+
+11
+00:01:05,040 --> 00:01:12,480
+But I believe that this rotate here will rotate 6 degrees clockwise, which will turn it to the right.
+
+12
+00:01:13,200 --> 00:01:19,840
+Yep, that looks kind of cool. But looking at the design, we want to rotate it to the left.
+
+13
+00:01:21,120 --> 00:01:26,480
+Rotate 6. And I can add the minus before the rotate. And now we're going counterclockwise,
+
+14
+00:01:26,480 --> 00:01:33,520
+just like we want. So this is kind of cool and jittery. It's kind of has a fun effect. But I thought
+
+15
+00:01:33,520 --> 00:01:38,960
+we could even if the designers didn't suggest add a little transition, they might be delighted with that.
+
+16
+00:01:38,960 --> 00:01:46,160
+So let's just add here a transition utility. And by itself, it's going to take care of adding a nice,
+
+17
+00:01:46,160 --> 00:01:53,920
+smooth 150 milliseconds transition, I believe is the default. We can see that on hover. Yep, 150.
+
+18
+00:01:53,920 --> 00:02:00,320
+And you can change that with duration. So let's do something silly. Duration 500. This is going to be
+
+19
+00:02:00,320 --> 00:02:10,400
+way too long. And this looks a little bit unresponsive and sloppy, tired. So let's go back to 150, which was
+
+20
+00:02:10,400 --> 00:02:15,760
+actually pretty good. So we can get rid of the duration. And hopefully the designers appreciate
+
+21
+00:02:15,760 --> 00:02:24,400
+the nice little touch. Whoop, got to save again. There we go. Those are the hover styles done. Let's now
+
+22
+00:02:24,400 --> 00:02:31,520
+tackle the focus styles. I will zoom in a bit inside my design so we can see clearer. So we once again
+
+23
+00:02:31,520 --> 00:02:37,520
+want a two pixel border, but we're talking about ring utilities. And you can see here it's actually
+
+24
+00:02:37,520 --> 00:02:43,760
+using box shadow. This is the drop shadow and it has a spread of two, which is this offset of two.
+
+25
+00:02:43,760 --> 00:02:52,160
+You can see behind, between the 7% background highlight and the ring, there is this two pixel
+
+26
+00:02:52,160 --> 00:02:59,600
+little white gap, which is a ring offset in Tailwind. So it's going to create a first box shadow,
+
+27
+00:02:59,600 --> 00:03:05,280
+two pixel white, and then around it another box shadow of two pixels highlight, just like we want.
+
+28
+00:03:05,280 --> 00:03:13,120
+So let's start by undoing the default focus styles with focus outline none. And so now you cannot see
+
+29
+00:03:13,120 --> 00:03:20,160
+anything even the element is in focus, but we'll replace that with focus ring 2, like before, and focus
+
+30
+00:03:20,160 --> 00:03:26,880
+ring highlight. So we're getting there, but we need to add the offset and we can do that with focus ring
+
+31
+00:03:26,880 --> 00:03:33,520
+offset. And once again we can choose the amount of offset, we want two pixels. So we'll go with ring
+
+32
+00:03:33,520 --> 00:03:40,800
+offset 2, and just like that we have our beautiful ring styles that are perfectly matching the design.
+
+33
+00:03:40,800 --> 00:03:46,320
+And I'm pretty sure that the designers will be impressed with it. You can even see the nice transition
+
+34
+00:03:46,320 --> 00:03:51,200
+as it appears, which makes it look really cool. I think they're going to be happy with the work.
+
+35
+00:03:51,200 --> 00:03:57,920
+We've done something super cool. Good job.
+

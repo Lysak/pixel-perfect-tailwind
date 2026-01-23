@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:02,960
+All right, this one's pretty quick and simple. Let's dive right in.
+
+2
+00:00:02,960 --> 00:00:10,640
+So for the EpicStack logo, we are going to add an animation delay of 0.5 seconds at the Excel breakpoint.
+
+3
+00:00:10,640 --> 00:00:29,980
+So here, Excel, animate slide left, and Excel, remember we did an arbitrary property, animation delay,
+
+4
+00:00:30,000 --> 00:00:34,100
+removing the comment here, and next, we're going to do the H1 tag.
+
+5
+00:00:34,100 --> 00:00:36,520
+So here, again, increase by half a second.
+
+6
+00:00:36,520 --> 00:00:40,760
+So it was at 0.3 and we're going to change that to 0.8.
+
+7
+00:00:40,760 --> 00:00:46,540
+You can see it's 0.3 seconds by default, but now at the Excel breakpoint, we bump it up to 0.8.
+
+8
+00:00:48,400 --> 00:00:55,420
+And let's do the last one. It's at 0.8, and then at Excel, we're going to go with 1.3 seconds.
+
+9
+00:00:55,420 --> 00:00:58,500
+So everything is bumped by half a second.
+
+10
+00:00:58,500 --> 00:01:03,880
+And now when I refresh the page, hopefully you will feel this wave starting top left and going through,
+
+11
+00:01:03,880 --> 00:01:06,720
+and then into the content section. Ready?
+
+12
+00:01:06,720 --> 00:01:10,520
+Let's look at it once again.
+
+13
+00:01:10,520 --> 00:01:16,600
+And you can see that the logo list and the paragraph finish at the same time.
+
+14
+00:01:16,600 --> 00:01:19,260
+And I think that makes things a little bit more balanced.
+
+15
+00:01:19,260 --> 00:01:23,920
+All right, we could nerd out on this animation forever for weeks and weeks, but let's stop right there.
+
+16
+00:01:28,500 --> 00:01:30,110
+
+

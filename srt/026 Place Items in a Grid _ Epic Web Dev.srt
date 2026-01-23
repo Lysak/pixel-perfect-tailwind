@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:04,160
+I know that some of you perceive the next exercise as intimidating but honestly,
+
+2
+00:00:04,160 --> 00:00:09,440
+as you'll find out, it's not that complicated. And with the 5x6 grid that we've set up in the
+
+3
+00:00:09,440 --> 00:00:14,320
+previous exercise, we're actually pretty close and already halfway there. We're going to leverage one
+
+4
+00:00:14,320 --> 00:00:19,760
+of CSS Grid's superpower, which is the ability to place elements in specific grid cells how
+
+5
+00:00:19,760 --> 00:00:36,080
+we decide to and this is going to be super handy for us. Are you ready? Let's dive in!
+

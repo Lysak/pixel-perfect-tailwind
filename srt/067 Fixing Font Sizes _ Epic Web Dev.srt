@@ -1,0 +1,8 @@
+1
+00:00:00,000 --> 00:00:04,640
+Alright, in this next step we're going to transfer the font size definition.
+
+2
+00:00:04,640 --> 00:00:09,680
+This is pretty tricky because we want to define the font size and the line height together,
+

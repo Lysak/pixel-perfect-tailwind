@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:05,640
+In this next step, we're going to organize the content here because it obviously doesn't look great just yet.
+
+2
+00:00:05,640 --> 00:00:13,640
+So on the design, you can see that the logo and the heading tag are aligned with the third row of tiles.
+
+3
+00:00:13,640 --> 00:00:16,640
+And then the paragraph is aligned with the fourth row here.
+
+4
+00:00:16,640 --> 00:00:18,240
+So we're going to do this.
+
+5
+00:00:18,240 --> 00:00:27,300
+We're going to put the logo and the heading tag on the same row, which means we need to define this content section here as a grid with two columns.
+
+6
+00:00:27,300 --> 00:00:29,300
+So let's do this. Good luck.
+

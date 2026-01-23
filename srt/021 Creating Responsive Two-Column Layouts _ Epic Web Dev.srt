@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:04,980
+Alright, now that we've covered all the subtle changes in responsive typography and spacing,
+
+2
+00:00:04,980 --> 00:00:10,920
+we can tackle the big change at the Excel breakpoint, which is this shift to two columns where the
+
+3
+00:00:10,920 --> 00:00:16,200
+content section comes to the right and then the tiles come to the left. We are not just yet going
+
+4
+00:00:16,200 --> 00:00:21,680
+to make this fancy grid arrangement, but let's place the things side by side in two columns.
+
+5
+00:00:21,680 --> 00:00:26,520
+And here are a few requirements. Well, first of all, the content section needs
+
+6
+00:00:26,520 --> 00:00:31,320
+to be on the right, so you need to work out how to do this. And then we're going to want the size or
+
+7
+00:00:31,320 --> 00:00:37,320
+the width of the left column to be defined by the column grid, so auto sizing, and we want the
+
+8
+00:00:37,320 --> 00:00:42,360
+other column to take the rest of the available space, so a fraction unit. And a quick tip, you
+
+9
+00:00:42,360 --> 00:00:48,180
+can use the grid calls brackets for the arbitrary value to pass these auto and fraction unit sizes.
+
+10
+00:00:48,180 --> 00:00:49,940
+Alright, I'll see you on the other side.
+

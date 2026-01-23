@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,560
+Our logo grid is now sorted and the next obvious step is to take care of the content section.
+
+2
+00:00:04,560 --> 00:00:10,640
+We're going to take these three elements and make them a grid and then defer to the parent grid so
+
+3
+00:00:10,640 --> 00:00:17,040
+we'll make them a subgrid so we can align them nicely within the parent grid and lined up with
+
+4
+00:00:17,040 --> 00:00:33,680
+the rows of the logo tiles. I'm sure you're going to nail this, good luck!
+

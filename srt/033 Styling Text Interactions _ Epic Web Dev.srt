@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,000
+This first segment is pretty simple.
+
+2
+00:00:02,000 --> 00:00:06,000
+You're going to apply the focus and hover state for the paragraph text.
+
+3
+00:00:06,000 --> 00:00:08,000
+Specifically the link inside the paragraph.
+
+4
+00:00:08,000 --> 00:00:14,000
+So refer to the Figma design for the hover and focus state.
+

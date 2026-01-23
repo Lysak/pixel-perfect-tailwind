@@ -1,0 +1,144 @@
+1
+00:00:00,000 --> 00:00:03,240
+We are done with the animations for our content section. Good stuff.
+
+2
+00:00:03,240 --> 00:00:08,360
+Next, we're going to tackle the logo tiles, and here we're going to do a super cool roll reveal,
+
+3
+00:00:08,600 --> 00:00:13,240
+or at least that's how I call it, effect, where the tiles start small and slightly rotated,
+
+4
+00:00:13,420 --> 00:00:15,760
+and roll reveal into place.
+
+5
+00:00:16,240 --> 00:00:19,740
+So for this, you're going to define yet another keyframe called rolled reveal.
+
+6
+00:00:19,960 --> 00:00:22,000
+It'll be a little more complex, but nothing crazy.
+
+7
+00:00:22,000 --> 00:00:26,160
+But I think that what's really going to sell the effect is to have the right easing curve.
+
+8
+00:00:26,360 --> 00:00:30,680
+So instead of just using ease out, we're going to try to have a fancy easing curve.
+
+9
+00:00:30,900 --> 00:00:33,720
+You can play with different values, and when you want a little bit more power,
+
+10
+00:00:33,820 --> 00:00:35,940
+you can use something called a bezier curve.
+
+11
+00:00:36,220 --> 00:00:40,040
+Animation can have a timing function, and you can pass a cubic bezier function.
+
+12
+00:00:40,320 --> 00:00:45,260
+They're pretty hard to write by hand, but luckily there is a website called cubicbezier.com
+
+13
+00:00:45,260 --> 00:00:51,140
+that lets you visually tweak the easing timing function from start to finish.
+
+14
+00:00:51,400 --> 00:00:54,040
+So you can see you can make it start really fast and then slow down,
+
+15
+00:00:54,180 --> 00:00:55,940
+and then finish really fast again.
+
+16
+00:00:56,200 --> 00:01:01,300
+And then when you hit preview, you will see the pink one in comparison to the linear one.
+
+17
+00:01:01,660 --> 00:01:04,220
+So the pink one goes whoosh, slows, and whoosh again.
+
+18
+00:01:04,780 --> 00:01:09,440
+And so you can pass this cubic bezier function for the animation timing function.
+
+19
+00:01:09,780 --> 00:01:12,880
+So you should play around with a few values and see what you like.
+
+20
+00:01:12,880 --> 00:01:17,460
+Another approach we could do here is try to leverage some exceptional work made in that space.
+
+21
+00:01:17,740 --> 00:01:20,960
+So there's a library called Open Props by Adam Argyle.
+
+22
+00:01:21,140 --> 00:01:22,700
+This is the website for the library,
+
+23
+00:01:22,900 --> 00:01:28,500
+which basically defines a whole lot of CSS variables for things like spacing, colors, and easings.
+
+24
+00:01:28,900 --> 00:01:33,460
+And something I particularly like here is there's your default easing, ease out,
+
+25
+00:01:33,800 --> 00:01:38,300
+but then there's some more advanced and fancy spring easing.
+
+26
+00:01:38,300 --> 00:01:39,920
+So let's try these.
+
+27
+00:01:39,920 --> 00:01:43,580
+And you can see that these spring have this little wobbly springy effect.
+
+28
+00:01:44,060 --> 00:01:47,060
+And I thought that'd be pretty cool to try to use one of them.
+
+29
+00:01:47,300 --> 00:01:50,660
+So there's no right or wrong here, but I want you to play with different values.
+
+30
+00:01:50,800 --> 00:01:54,780
+Try cubic bezier curves and try Open Props ease CSS variables.
+
+31
+00:01:55,200 --> 00:01:59,120
+To make it easy for you, the easing CSS variables of the Open Props library
+
+32
+00:01:59,120 --> 00:02:01,440
+have already been imported in your Tailwind config.
+
+33
+00:02:01,440 --> 00:02:04,900
+So you essentially just have to go and consume it in your animation.
+
+34
+00:02:05,300 --> 00:02:07,380
+And with that, I'm going to leave you to that.
+
+35
+00:02:07,660 --> 00:02:08,140
+Have fun.
+
+36
+00:02:08,340 --> 00:02:08,720
+Good luck.
+

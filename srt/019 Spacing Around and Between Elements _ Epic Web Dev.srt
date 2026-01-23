@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:04,160
+In this next step we're going to do the exact same treatment but this time we're going to focus on the
+
+2
+00:00:04,160 --> 00:00:09,520
+spacing around and between elements. We're going to start at the mobile breakpoint and then work
+
+3
+00:00:09,520 --> 00:00:14,800
+our way through the different breakpoints to make sure that everything looks exactly as it should.
+
+4
+00:00:14,800 --> 00:00:27,600
+You've got this!
+

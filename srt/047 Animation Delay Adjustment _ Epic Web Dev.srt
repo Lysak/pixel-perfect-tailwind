@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:02,740
+Our staggered animation is already looking incredible.
+
+2
+00:00:02,740 --> 00:00:08,060
+We are just going to add a last little touch, a tiny coat of paint to make it super polished.
+
+3
+00:00:08,060 --> 00:00:09,500
+So have a look at this.
+
+4
+00:00:09,500 --> 00:00:14,240
+I feel like right now, now that we added the staggered delay here, the animation here
+
+5
+00:00:14,240 --> 00:00:19,220
+happens a little bit too early and the eye is caught up watching this stuff and kind
+
+6
+00:00:19,220 --> 00:00:21,700
+of misses this animation happening.
+
+7
+00:00:21,700 --> 00:00:28,480
+So I want you to delay the delay of this animation so that the animation goes from left to right
+
+8
+00:00:28,480 --> 00:00:32,860
+and then passes on to the sort of like a wave going through the whole UI.
+
+9
+00:00:32,860 --> 00:00:40,180
+So we're going to add about half a second delay to each of the animation delay only for the
+
+10
+00:00:40,180 --> 00:00:45,520
+Excel breakpoint because at other screen sizes, the content section is at the top and we don't
+
+11
+00:00:45,520 --> 00:00:49,640
+want to delay the first thing that people will see basically.
+
+12
+00:00:49,640 --> 00:00:54,820
+But at the Excel breakpoint, add a bit of delay here at the Excel breakpoint to make sure that
+
+13
+00:00:54,820 --> 00:00:59,820
+the animation and the whole page loading is super smooth and fluid.
+

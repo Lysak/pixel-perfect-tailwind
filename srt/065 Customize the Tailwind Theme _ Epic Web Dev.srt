@@ -1,0 +1,100 @@
+1
+00:00:00,000 --> 00:00:03,360
+All right, so we've clearly broken some of our styles here.
+
+2
+00:00:03,360 --> 00:00:07,960
+And in this segment, we're going to start fixing it back by porting stuff from the JavaScript
+
+3
+00:00:07,960 --> 00:00:11,060
+config file to the theme definition in CSS.
+
+4
+00:00:11,060 --> 00:00:13,900
+We're going to do this slowly but surely, step by step.
+
+5
+00:00:13,900 --> 00:00:18,880
+First we're going to extend the screens, colors, and font family objects, so these three.
+
+6
+00:00:18,880 --> 00:00:23,000
+And then you're going to stop there and the next customizations will be done in future
+
+7
+00:00:23,000 --> 00:00:24,000
+segments.
+
+8
+00:00:24,000 --> 00:00:32,400
+So the way you define the theme in Tailwind version 4 in CSS is by using the at theme block.
+
+9
+00:00:32,400 --> 00:00:36,760
+And then you can define CSS variable with specific naming convention.
+
+10
+00:00:36,760 --> 00:00:43,640
+So if you wanted to define a candy color of pink, you could go dash dash color dash candy
+
+11
+00:00:43,640 --> 00:00:46,320
+and then define whatever color you want here.
+
+12
+00:00:46,320 --> 00:00:49,720
+And the same for a font size dash dash font.
+
+13
+00:00:49,720 --> 00:00:55,760
+And you can see the suggestion here coming along font size huge 8 rem.
+
+14
+00:00:55,760 --> 00:01:01,760
+And so you can see that this is actual CSS and this is going to do the equivalent that you
+
+15
+00:01:01,760 --> 00:01:06,840
+would do in JavaScript config file for font size or colors.
+
+16
+00:01:06,840 --> 00:01:10,320
+So how do you know what keys are available in the theme?
+
+17
+00:01:13,640 --> 00:01:17,760
+You can also find an exhaustive list of these available keys in the theme.
+
+18
+00:01:17,760 --> 00:01:20,300
+It's linked in the documentation for this exercise.
+
+19
+00:01:20,300 --> 00:01:23,780
+And let me pull up the link here and I'm going to zoom this.
+
+20
+00:01:23,780 --> 00:01:28,700
+So you can see we have our defaults, breakpoints, colors.
+
+21
+00:01:28,700 --> 00:01:35,560
+This is the entire theme, but it shows you how you can define specific keys, blur, border
+
+22
+00:01:35,560 --> 00:01:37,520
+radius, shadow, etc.
+
+23
+00:01:37,520 --> 00:01:39,220
+So you can refer to this.
+
+24
+00:01:39,220 --> 00:01:43,220
+And when you're ready, go ahead and start putting the first parts of our customization
+
+25
+00:01:43,220 --> 00:01:44,980
+into the CSS configuration.
+

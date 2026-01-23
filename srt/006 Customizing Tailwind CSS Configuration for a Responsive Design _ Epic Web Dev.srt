@@ -1,0 +1,600 @@
+1
+00:00:00,000 --> 00:00:01,080
+All right, let's do this.
+
+2
+00:00:01,080 --> 00:00:04,920
+I'll quickly remove the comments about Tailwind v4 config now that you're aware of this.
+
+3
+00:00:04,920 --> 00:00:08,160
+And we'll go through things in the order of the comments here.
+
+4
+00:00:08,160 --> 00:00:12,120
+So the first one is the screens object, which is used for the different breakpoints.
+
+5
+00:00:12,120 --> 00:00:16,680
+So screens, and you can see autocomplete suggestions being super useful.
+
+6
+00:00:16,680 --> 00:00:19,120
+And I'll add a comma before I forget.
+
+7
+00:00:19,120 --> 00:00:24,880
+And I'm quickly going to pull up the Tailwind CSS documentation and look for the screens customization.
+
+8
+00:00:24,880 --> 00:00:27,800
+So we can see the default screen sizes.
+
+9
+00:00:27,800 --> 00:00:34,280
+So you can see small is 640, then 768, then 1024, 1280.
+
+10
+00:00:34,280 --> 00:00:42,280
+And if we compare this with our Figma design, you'll find out that the MD breakpoint and the XL breakpoint are matching the default Tailwind settings.
+
+11
+00:00:42,280 --> 00:00:44,560
+But the small and large are different.
+
+12
+00:00:44,560 --> 00:00:52,160
+So small 520 and large 976 is what we want to configure to replace the 640 and 1024.
+
+13
+00:00:52,160 --> 00:00:53,400
+So I'll close this page.
+
+14
+00:00:53,400 --> 00:00:57,640
+And here we're going to go small to override the small breakpoint.
+
+15
+00:00:57,640 --> 00:01:01,720
+So we're extending the screens object, but we're redefining the SM key.
+
+16
+00:01:01,720 --> 00:01:08,760
+So it's going to overwrite the specific one without deleting or overriding the other values in the screens object.
+
+17
+00:01:12,280 --> 00:01:15,600
+So let's go of ourselfie.
+
+18
+00:01:15,600 --> 00:01:18,760
+I will quickly open the app.tsx file.
+
+19
+00:01:18,760 --> 00:01:26,680
+And all I want to do is let me scroll down, try one of these classes class name equals SM uppercase.
+
+20
+00:01:26,680 --> 00:01:32,360
+And you can see that the mean width is now set to 520, which matches what we've redefined.
+
+21
+00:01:32,360 --> 00:01:37,800
+If I comment that out and hover over my class, it should go back to 640, which it does.
+
+22
+00:01:37,800 --> 00:01:40,040
+So that tells me that it's working properly.
+
+23
+00:01:40,040 --> 00:01:41,800
+I'll try the same with LG.
+
+24
+00:01:41,800 --> 00:01:44,200
+And so here I'm expecting 1024.
+
+25
+00:01:44,200 --> 00:01:44,440
+Yeah.
+
+26
+00:01:44,440 --> 00:01:48,760
+But if I was to comment that out, we should fall back to the default value, which is...
+
+27
+00:01:52,200 --> 00:01:54,680
+Looks like I've made a mistake by trusting Copilot.
+
+28
+00:01:54,680 --> 00:01:56,440
+And that happens quite a lot.
+
+29
+00:01:56,440 --> 00:01:59,960
+We've refined it to the default value of 1024.
+
+30
+00:01:59,960 --> 00:02:04,040
+What we wanted was actually 976.
+
+31
+00:02:04,040 --> 00:02:05,800
+So let's rectify that.
+
+32
+00:02:05,800 --> 00:02:07,240
+976.
+
+33
+00:02:07,240 --> 00:02:13,000
+And now on hover, I'm hoping that it shows the new 976 pixels and we're good to go.
+
+34
+00:02:13,000 --> 00:02:15,000
+So apologies for the little hiccup here.
+
+35
+00:02:15,000 --> 00:02:19,240
+I will leave this in the recording because I think this is a perfect use case of why you
+
+36
+00:02:19,240 --> 00:02:23,160
+should always sort of fact check what GitHub Copilot is giving you.
+
+37
+00:02:23,160 --> 00:02:23,400
+All right.
+
+38
+00:02:23,400 --> 00:02:28,520
+So now that I know my custom breakpoints work, I'll remove the class name here.
+
+39
+00:02:28,520 --> 00:02:34,760
+I'll also close this file so we have a little bit more space and remove the comment and we can move to the next step.
+
+40
+00:02:35,320 --> 00:02:36,360
+The colors object.
+
+41
+00:02:37,000 --> 00:02:43,800
+If we look here, black exists in Tailwind and you can see this custom color is actually slate 600,
+
+42
+00:02:43,800 --> 00:02:47,880
+which matches the default Tailwind theme so we can keep it.
+
+43
+00:02:47,880 --> 00:02:51,800
+And we really only want to customize this highlight color.
+
+44
+00:02:51,800 --> 00:02:58,120
+Even that one that looks like another custom color, it's actually the same highlight at 7% opacity.
+
+45
+00:02:58,120 --> 00:03:05,560
+So if I look at the color here, you can see that it's using the highlight color, but with a 7% opacity.
+
+46
+00:03:05,560 --> 00:03:09,000
+So here the transparency is dialed down to 7%.
+
+47
+00:03:09,000 --> 00:03:12,040
+If I was going back to 100, we'd have the exact same color.
+
+48
+00:03:12,040 --> 00:03:15,080
+So all that to say, we just need to define one color.
+
+49
+00:03:15,080 --> 00:03:23,000
+It's going to be called highlight and the value is going to be 6202FF, which I will copy in my clipboard now.
+
+50
+00:03:23,000 --> 00:03:30,840
+And we will extend the colors object, pass a new highlight color and define it to that hex value.
+
+51
+00:03:30,840 --> 00:03:32,280
+And let's not forget the comma.
+
+52
+00:03:32,280 --> 00:03:39,160
+And since we have that color now, we can already do the little epic coloring check on the app.tsx.
+
+53
+00:03:39,160 --> 00:03:46,200
+So here I will wrap the word epic in a span and add the class name of text.
+
+54
+00:03:46,200 --> 00:03:47,880
+We should find highlight here.
+
+55
+00:03:47,880 --> 00:03:49,720
+And there it is with the color swatch.
+
+56
+00:03:49,720 --> 00:03:50,440
+Beautiful.
+
+57
+00:03:50,440 --> 00:03:54,440
+This tells me already it's working if IntelliSense can find it and give us the swatch.
+
+58
+00:03:54,440 --> 00:03:57,640
+And yep, sure enough, let me bump the zoom a little bit more.
+
+59
+00:03:57,640 --> 00:04:00,760
+You can see that beautiful highlight color.
+
+60
+00:04:00,760 --> 00:04:06,200
+And let's go back down to, I think 125 is a good zoom level for my screen resolution here.
+
+61
+00:04:06,200 --> 00:04:07,320
+Let's remove the comments.
+
+62
+00:04:07,320 --> 00:04:10,520
+This part is done and let's head back to our config file.
+
+63
+00:04:10,520 --> 00:04:11,560
+We've done this.
+
+64
+00:04:11,560 --> 00:04:16,680
+The next thing we want to do is change the font family to the pop-ins Google font.
+
+65
+00:04:16,680 --> 00:04:20,680
+Remember, we already have the font loaded in our project.
+
+66
+00:04:20,680 --> 00:04:28,600
+So we really just need to customize the tailwind font family object and we'll create a new pop-ins
+
+67
+00:04:28,600 --> 00:04:35,880
+family and just as it suggests, pass an array with pop-ins first with a fallback to sense serif.
+
+68
+00:04:35,880 --> 00:04:39,400
+And there is an extra closing bracket for no reason.
+
+69
+00:04:39,400 --> 00:04:42,280
+So you might notice that nothing has changed here.
+
+70
+00:04:42,280 --> 00:04:48,440
+And it's because we have defined the pop-ins font family as a utility class, font-pop-ins,
+
+71
+00:04:48,440 --> 00:04:49,960
+but we're not using it anywhere.
+
+72
+00:04:49,960 --> 00:04:55,400
+And this is why we are now going to put this font pop-ins class on a very high level parent
+
+73
+00:04:55,400 --> 00:04:56,680
+that wraps the whole app.
+
+74
+00:04:56,680 --> 00:05:00,440
+And so we can do this on the body tag in the index.html file.
+
+75
+00:05:00,440 --> 00:05:04,200
+So down here, I'm going to scroll down class.
+
+76
+00:05:04,200 --> 00:05:07,960
+Beware, this is not a TSX JSX file.
+
+77
+00:05:07,960 --> 00:05:09,640
+This is an HTML file.
+
+78
+00:05:09,640 --> 00:05:13,800
+So you were using class here, not class name, because this is HTML.
+
+79
+00:05:13,800 --> 00:05:17,880
+So class font dash, and we should find our pop-ins font.
+
+80
+00:05:17,880 --> 00:05:18,920
+There it is.
+
+81
+00:05:18,920 --> 00:05:22,520
+And this is still not working.
+
+82
+00:05:22,520 --> 00:05:25,960
+I'll let you pause the video and tell me why this is not working.
+
+83
+00:05:29,320 --> 00:05:29,720
+All right.
+
+84
+00:05:29,720 --> 00:05:36,120
+So as you've guessed, I believe this is because if we look at our Tailwind config file again,
+
+85
+00:05:36,120 --> 00:05:41,880
+and we scroll up to the content array, what we've defined here is .src,
+
+86
+00:05:41,880 --> 00:05:45,240
+and then anything that ends in TS, TSX JS JSX.
+
+87
+00:05:45,240 --> 00:05:49,480
+So if I open the file browser, the src folder is that one.
+
+88
+00:05:49,480 --> 00:05:55,400
+And so Tailwind is looking into all the TypeScript and JavaScript files inside the src.
+
+89
+00:05:55,400 --> 00:06:02,920
+But we have applied our font pop-ins file in index.html, which is outside of the source directory,
+
+90
+00:06:02,920 --> 00:06:05,000
+and also ends with HTML.
+
+91
+00:06:05,000 --> 00:06:10,840
+So Tailwind does not look at it at all, and therefore ignores these font pop-ins.
+
+92
+00:06:10,840 --> 00:06:15,960
+And so this specific class does not generate the appropriate CSS that it needs.
+
+93
+00:06:15,960 --> 00:06:20,280
+And so we need to add the index.html file in the config file.
+
+94
+00:06:20,280 --> 00:06:27,880
+We can do this by adding a second line here and go current directory index.html.
+
+95
+00:06:27,880 --> 00:06:32,200
+And as soon as I save this, look up here, 3, 2, 1, save.
+
+96
+00:06:32,200 --> 00:06:33,000
+Here we go.
+
+97
+00:06:33,000 --> 00:06:37,800
+Now we have switched to the pop-ins font, which looks fabulous.
+
+98
+00:06:38,840 --> 00:06:39,560
+Happy days.
+
+99
+00:06:39,560 --> 00:06:41,720
+We can remove this comment now.
+
+100
+00:06:41,720 --> 00:06:46,360
+Let me also clean up the comment in the index.html file.
+
+101
+00:06:46,360 --> 00:06:49,320
+And let's look at what is left for us to do.
+
+102
+00:06:49,320 --> 00:06:50,920
+We've done the font family.
+
+103
+00:06:50,920 --> 00:06:54,280
+The next thing we want to do is the font size object.
+
+104
+00:06:54,280 --> 00:07:00,600
+As I mentioned, the designers have specified the font size and line height for all the font sizes.
+
+105
+00:07:00,600 --> 00:07:09,720
+And actually, the text 4.xl and 5.xl are the default values found in Tailwind CSS theme by default.
+
+106
+00:07:09,720 --> 00:07:15,800
+And what we really need to add is the custom in between 4.5xl and 5.5xl.
+
+107
+00:07:15,800 --> 00:07:21,160
+So this is a very similar process to the screens we've done for the first step of this exercise.
+
+108
+00:07:21,160 --> 00:07:25,640
+You can see we have some descriptive comments for both as per the font size and line height.
+
+109
+00:07:25,640 --> 00:07:28,280
+So you don't need to switch back and forth between the Figma design.
+
+110
+00:07:28,280 --> 00:07:32,520
+This is really helpful because it also helps copilots know what we want to do.
+
+111
+00:07:32,520 --> 00:07:37,400
+So my guess is as soon as I go font size, it is going to know exactly what I want.
+
+112
+00:07:37,400 --> 00:07:39,320
+Hey, look at this.
+
+113
+00:07:39,320 --> 00:07:41,880
+But this time I'm going to fact check.
+
+114
+00:07:41,880 --> 00:07:44,920
+4.5xl, 2.625, yes.
+
+115
+00:07:45,480 --> 00:07:47,000
+And 1.15.
+
+116
+00:07:47,000 --> 00:07:49,720
+I like that it highlights to tell me that it's the same.
+
+117
+00:07:49,720 --> 00:07:54,600
+And then 5.5xl, we have 3.375 and 1.
+
+118
+00:07:55,160 --> 00:07:57,560
+Well, copilot, you've redeemed yourself.
+
+119
+00:07:57,560 --> 00:07:58,200
+Well done.
+
+120
+00:07:58,200 --> 00:08:03,320
+So you can see that the tip from the money bag tells us that you can use an array.
+
+121
+00:08:03,320 --> 00:08:05,800
+That's something good to know in Tailwind config.
+
+122
+00:08:05,800 --> 00:08:08,760
+Let me pull up the docs once again.
+
+123
+00:08:08,760 --> 00:08:09,880
+Font size.
+
+124
+00:08:10,680 --> 00:08:16,440
+If we scroll down to the customizations, you can see by default, you can just pass the value here.
+
+125
+00:08:16,440 --> 00:08:22,680
+Or if you want to be more specific, you can pass an array, a tuple, where the first value is the font
+
+126
+00:08:22,680 --> 00:08:26,280
+size and the second one is the line height, which is what we do here.
+
+127
+00:08:26,280 --> 00:08:31,160
+And you can take it even further if you want to define things like letter spacing, font weight.
+
+128
+00:08:31,160 --> 00:08:34,840
+Always the first index of the array will be the font size.
+
+129
+00:08:34,840 --> 00:08:39,720
+And then you can have a config object with more key value pairs like that.
+
+130
+00:08:39,720 --> 00:08:45,160
+So here we use this config approach, which is an array with two values without keys.
+
+131
+00:08:45,160 --> 00:08:48,280
+First one is the font size and second one is the line height.
+
+132
+00:08:48,280 --> 00:08:52,360
+I can close this and I can remove all of that.
+
+133
+00:08:52,360 --> 00:08:56,360
+And I believe with that, we should be done.
+
+134
+00:08:56,360 --> 00:08:59,960
+I'm quickly going to verify that everything is working properly.
+
+135
+00:08:59,960 --> 00:09:01,880
+Let's go back to class name on our H1.
+
+136
+00:09:01,880 --> 00:09:04,440
+Doesn't matter what we put, it's really to try things.
+
+137
+00:09:04,440 --> 00:09:06,600
+So we've tested the colors up here.
+
+138
+00:09:06,600 --> 00:09:08,280
+We've tried the screen sizes.
+
+139
+00:09:08,280 --> 00:09:11,240
+We've done the font pop-ins, but I want to test the font sizes.
+
+140
+00:09:11,240 --> 00:09:14,920
+So text for and there's our 4.5 XL.
+
+141
+00:09:14,920 --> 00:09:19,960
+And as you can see, it defines both the font size and the line height, which is phenomenal.
+
+142
+00:09:20,520 --> 00:09:21,160
+Phenomenal.
+
+143
+00:09:23,560 --> 00:09:24,680
+Sorry about that.
+
+144
+00:09:24,680 --> 00:09:25,800
+I had too much coffee today.
+
+145
+00:09:26,440 --> 00:09:31,480
+Okay, so let's just verify for good measure that it also works at the small break point.
+
+146
+00:09:31,480 --> 00:09:33,880
+So it should wrap in our custom 520.
+
+147
+00:09:33,880 --> 00:09:37,000
+And everything is working swimmingly.
+
+148
+00:09:37,000 --> 00:09:38,760
+I am super happy with it.
+
+149
+00:09:38,760 --> 00:09:42,760
+And with all that out of the way, I think we can now put our designer hat on
+
+150
+00:09:42,760 --> 00:09:58,280
+and start transcribing this beautiful design in Figma to a functional Tailwind CSS website.
+

@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:05,440
+So far in this workshop, we've done all of our theme configuration in the JavaScript Tailwind config file.
+
+2
+00:00:05,440 --> 00:00:09,360
+Up to Tailwind version 3, this is the only way that you can configure your theme.
+
+3
+00:00:09,360 --> 00:00:15,440
+Tailwind version 4 has a brand new way of configuring your theme directly in CSS with CSS variables.
+
+4
+00:00:15,440 --> 00:00:20,800
+The JavaScript config file will still work, but the CSS configuration simplifies a lot of stuff.
+
+5
+00:00:20,800 --> 00:00:24,160
+Now this doesn't mean that what we've done so far is not useful knowledge.
+
+6
+00:00:24,160 --> 00:00:29,120
+You might be working on a v3 project where you have to do things in the JavaScript configuration.
+
+7
+00:00:29,120 --> 00:00:30,720
+This knowledge is not going anywhere.
+
+8
+00:00:30,720 --> 00:00:34,480
+But to make sure that you understand how the CSS config works in version 4,
+
+9
+00:00:34,480 --> 00:00:40,640
+we're going to take everything that we've defined in JavaScript and move that to CSS using CSS variables.
+
+10
+00:00:40,640 --> 00:00:47,040
+We're going to port our custom breakpoints, font sizes, color, font family, keyframes, everything.
+
+11
+00:00:47,040 --> 00:00:49,040
+Are you ready? Let's jump in!
+

@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:05,140
+This first segment is super quick. It's going to break your design and also probably break your brain.
+
+2
+00:00:05,140 --> 00:00:11,400
+We're going to make our logo tiles defer the grid management to its parent by using subgrid.
+
+3
+00:00:11,400 --> 00:00:17,700
+And like I said, we're going to break things, but it's going to prepare the terrain for what we want to do in the bigger picture.
+
+4
+00:00:17,700 --> 00:00:23,060
+Now, it's quite likely you have not used subgrid before, so just go along with the instructions, go with the flow.
+
+5
+00:00:23,060 --> 00:00:26,960
+If you're confused, that's fine. Hopefully it will all make sense in the end.
+

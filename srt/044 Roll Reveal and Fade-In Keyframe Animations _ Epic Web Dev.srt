@@ -1,0 +1,432 @@
+1
+00:00:00,000 --> 00:00:10,980
+Alright, let's start by creating this role reveal keyframe animation and just making a note that the easing from the open props library is already imported in the file for us later.
+
+2
+00:00:11,320 --> 00:00:15,480
+So I'll remove this comment and scroll down to the keyframe section.
+
+3
+00:00:15,480 --> 00:00:24,260
+You can see below we have our slide left and slide top but above the comment here I will define the new role reveal keyframe.
+
+4
+00:00:24,860 --> 00:00:31,100
+And here I know because I got tricked by Copilot during the live workshop what it's proposing here is not correct.
+
+5
+00:00:31,640 --> 00:00:33,880
+Opacity is not a transform property.
+
+6
+00:00:34,300 --> 00:00:40,680
+Anyway so we're going to ignore Copilot and at the from keyframe we're going to do a few things.
+
+7
+00:00:40,680 --> 00:00:45,580
+Let's do the opacity first. Opacity and remember it wants a string of 0.
+
+8
+00:00:45,960 --> 00:00:51,240
+The scale is going to be the transform and here Copilot now knows what we're going to do.
+
+9
+00:00:51,500 --> 00:00:55,860
+Rotate 12 degrees and scale 0%. That seems correct to me.
+
+10
+00:00:56,100 --> 00:00:59,540
+Maybe I can make it sit on one line so it looks a little bit more tidy.
+
+11
+00:01:00,040 --> 00:01:03,740
+Yeah and then I will duplicate this for the 2 keyframe.
+
+12
+00:01:04,280 --> 00:01:08,520
+The opacity is going to be 1. The rotation is going to be 0 degrees.
+
+13
+00:01:08,520 --> 00:01:12,520
+I think you can just have 0 and the scale is going to be 100%.
+
+14
+00:01:13,120 --> 00:01:20,940
+And I believe and I prefer using values of 0 and 1 and anything in between instead of percent values but it's just a personal preference.
+
+15
+00:01:21,320 --> 00:01:26,520
+So let's save that and I can remove the comments about creating this role reveal keyframe.
+
+16
+00:01:27,320 --> 00:01:33,980
+Now as I mentioned earlier we want to respect these prefers reduce motion settings that a user may have turned on.
+
+17
+00:01:34,180 --> 00:01:37,540
+So we want to create an alternative which is much less in your face.
+
+18
+00:01:38,520 --> 00:01:40,100
+Simple reveal fade in.
+
+19
+00:01:40,280 --> 00:01:43,420
+So let's create another keyframe called fade in.
+
+20
+00:01:43,640 --> 00:01:47,560
+And this one is going to be very simple from opacity 0 to opacity 1.
+
+21
+00:01:47,740 --> 00:01:48,280
+And you know what?
+
+22
+00:01:48,360 --> 00:01:54,220
+If the 2 keyframe animates to a default value, opacity 100% is a default value,
+
+23
+00:01:54,320 --> 00:01:58,180
+I am pretty sure you can omit that and just have the from keyframe.
+
+24
+00:01:58,180 --> 00:02:00,060
+And maybe we can add a comment here.
+
+25
+00:02:00,060 --> 00:02:03,980
+So let's create a reduced motion alternative.
+
+26
+00:02:30,060 --> 00:02:36,140
+And we're going to go with the ease out, easing curve and again backwards animation fill mode
+
+27
+00:02:36,140 --> 00:02:37,380
+just to see what it looks like.
+
+28
+00:02:37,600 --> 00:02:41,040
+And let me remove all of these comments because I know what I'm doing here.
+
+29
+00:02:41,040 --> 00:02:42,940
+So this is the work that we've done.
+
+30
+00:02:42,940 --> 00:02:46,580
+Created role reveal keyframe, fading keyframe and these two here.
+
+31
+00:02:46,580 --> 00:02:49,520
+Let's go and try implement that on the logo tiles.
+
+32
+00:02:49,520 --> 00:02:57,120
+And then we're going to tweak the easing curve animation timing function here on the role reveal animation.
+
+33
+00:02:57,120 --> 00:03:04,940
+So app.tsx and we need to go find the list items, which is where we're going to apply the styles.
+
+34
+00:03:05,160 --> 00:03:07,360
+Each tile is wrapped in an li element.
+
+35
+00:03:07,840 --> 00:03:08,600
+And that's very important.
+
+36
+00:03:08,740 --> 00:03:12,840
+Only use role reveal if the user has not opted in reduce motion.
+
+37
+00:03:13,360 --> 00:03:14,740
+Otherwise, use fade in.
+
+38
+00:03:15,060 --> 00:03:19,180
+And we'll pull out the OS settings panel to show you how that works.
+
+39
+00:03:19,400 --> 00:03:21,000
+So at this point, you've probably done your homework,
+
+40
+00:03:21,000 --> 00:03:26,780
+but Tailwind has this motion safe modifier that lets you use the prefers reduce motion.
+
+41
+00:03:26,780 --> 00:03:28,580
+So let's get rid of all this.
+
+42
+00:03:28,580 --> 00:03:34,240
+And I will move that on multiple columns for no other reason than organization and personal preference.
+
+43
+00:03:34,240 --> 00:03:36,020
+And I will have an animation comments.
+
+44
+00:03:36,020 --> 00:03:38,320
+You see, Copilot knew what I was about to do.
+
+45
+00:03:38,320 --> 00:03:42,040
+And here we want to use animate role reveal.
+
+46
+00:03:42,040 --> 00:03:46,820
+But remember, we are going to need to wrap this in a prefers reduce motion guard.
+
+47
+00:03:46,820 --> 00:03:49,000
+For now, I'll use it vanilla like this.
+
+48
+00:03:49,000 --> 00:03:51,280
+And let's refresh our page.
+
+49
+00:03:52,640 --> 00:03:53,700
+And look at this.
+
+50
+00:03:53,780 --> 00:03:54,580
+It's not bad at all.
+
+51
+00:03:54,640 --> 00:03:57,900
+You can see all the tiles role revealing themselves.
+
+52
+00:03:58,500 --> 00:03:59,580
+It's a good start.
+
+53
+00:03:59,940 --> 00:04:02,720
+I will now pull the macOS settings panel.
+
+54
+00:04:02,960 --> 00:04:05,220
+And so we have this reduce motion here.
+
+55
+00:04:05,220 --> 00:04:11,480
+So right now, if I opt in reduce motion and I refresh the page, the animation still happens.
+
+56
+00:04:11,780 --> 00:04:13,560
+If I turn it off, it also happens.
+
+57
+00:04:13,560 --> 00:04:22,060
+And what we want to happen is that when we toggle the reduce motion like so, the animation does not do this.
+
+58
+00:04:22,060 --> 00:04:26,060
+And instead uses the simple fade in keyframe animation.
+
+59
+00:04:26,060 --> 00:04:27,960
+And that's very simple to achieve.
+
+60
+00:04:27,960 --> 00:04:31,500
+We can here go motion save column.
+
+61
+00:04:31,500 --> 00:04:35,360
+And this is Tailwind's prefers reduce motion media query.
+
+62
+00:04:35,360 --> 00:04:38,420
+You can see literally prefers reduce motion, no preference.
+
+63
+00:04:38,420 --> 00:04:42,320
+In other words, has not opted in prefers reduce motion.
+
+64
+00:04:42,320 --> 00:04:44,440
+And then we're going to run the role reveal.
+
+65
+00:04:44,940 --> 00:04:50,780
+So now when I toggle reduce motion, if I opt out of it, the animation should happen like that.
+
+66
+00:04:51,000 --> 00:04:55,440
+But when I opt back in, it should not do the role reveal animation.
+
+67
+00:04:55,440 --> 00:04:56,440
+So that works.
+
+68
+00:04:56,440 --> 00:05:00,440
+But now we want to replace the nothingness with a simple fade in.
+
+69
+00:05:00,440 --> 00:05:02,440
+And that's pretty straightforward.
+
+70
+00:05:02,440 --> 00:05:06,080
+The baseline animation will be animate fade in.
+
+71
+00:05:06,080 --> 00:05:10,480
+So we can leave it raw without any guard because this is going to be the default.
+
+72
+00:05:10,480 --> 00:05:13,000
+And then this is going to override it.
+
+73
+00:05:13,000 --> 00:05:22,560
+If the motion save condition is detected, you could, if you wanted to do motion and use the other one motion reduce to be very explicit about it.
+
+74
+00:05:22,560 --> 00:05:30,560
+But without it, it's going to work by default because that is not going to apply if prefers reduce motion is turned on.
+
+75
+00:05:30,560 --> 00:05:32,120
+But let's look at it now.
+
+76
+00:05:32,120 --> 00:05:35,880
+If I allow motions to happen, we have the role reveal.
+
+77
+00:05:35,880 --> 00:05:39,200
+And if I don't, we have a simple fade in.
+
+78
+00:05:39,200 --> 00:05:41,400
+Role reveal, simple fade in.
+
+79
+00:05:41,400 --> 00:05:42,200
+Beautiful.
+
+80
+00:05:42,200 --> 00:05:50,560
+Like I said, we don't really need here the motion reduce flag because the CSS will try to apply this fade in in every scenario.
+
+81
+00:05:50,560 --> 00:05:54,840
+But then if allowed, we will override it with this motion safe modifier.
+
+82
+00:05:54,840 --> 00:05:55,640
+Beautiful.
+
+83
+00:05:55,640 --> 00:06:03,000
+The last thing we want to do here in the case of a permitted motion is to tweak the easing curve.
+
+84
+00:06:03,000 --> 00:06:08,920
+Remember, we're just using ease out and we're going to play with open props spring easings for that.
+
+85
+00:06:08,920 --> 00:06:13,320
+So back in the Tailwind config file where we use ease out.
+
+86
+00:06:13,320 --> 00:06:17,320
+Instead, we're going to want to use these easings from open props.
+
+87
+00:06:20,560 --> 00:06:30,000
+And if we want to use an object with multiple CSS variables, we are going to turn this into a template string so we can interpolate some JavaScript here.
+
+88
+00:06:30,000 --> 00:06:33,040
+And we are going to reach for the easings.
+
+89
+00:06:33,040 --> 00:06:39,640
+The beauty of that JavaScript import is we can see all the possible values from the easings collection.
+
+90
+00:06:39,640 --> 00:06:42,560
+And we are going to go with a spring.
+
+91
+00:06:42,560 --> 00:06:44,160
+Let's try five just for fun.
+
+92
+00:06:44,160 --> 00:06:45,880
+It's probably a little too much.
+
+93
+00:06:45,880 --> 00:06:52,560
+And you can see that the syntax was adapted because this variable has dashes and characters that cannot be in a variable.
+
+94
+00:06:52,560 --> 00:06:54,400
+So it has to be wrapped in quotes.
+
+95
+00:06:54,400 --> 00:06:56,960
+So we use the bracket syntax to access it.
+
+96
+00:06:56,960 --> 00:07:01,640
+And before I use it, let me show you on the app that TSX what happens now.
+
+97
+00:07:01,640 --> 00:07:08,880
+If I scroll down to see what is represented by that spring animation, you can see we have a very complex linear function here,
+
+98
+00:07:08,880 --> 00:07:19,440
+which defines this springy animation where it overshoots a little bit over one here, 0.716, and then comes back down below and then lands on one.
+
+99
+00:07:19,440 --> 00:07:26,000
+So this would be very tedious to write by hand, and it's really nice that we can consume a CSS variable that does all the hard work for us.
+
+100
+00:07:26,000 --> 00:07:34,560
+It's obviously going to be way too slow, but it's going to illustrate the spring where you can see clearly that the elements overshoot,
+
+101
+00:07:35,760 --> 00:07:38,640
+boing, and then bounce back into place.
+
+102
+00:07:38,640 --> 00:07:41,440
+So let's replace that with real values that we want.
+
+103
+00:07:41,440 --> 00:07:48,560
+So 0.4 seconds, and we're going to use the spring 2, which is a little bit stiffer and less wobbly.
+
+104
+00:07:49,440 --> 00:07:54,080
+So this is a really nice subtle, but slightly bouncy springy animation.
+
+105
+00:07:55,840 --> 00:07:58,720
+And that, my friend, gets us in a really nice position.
+
+106
+00:07:58,720 --> 00:08:08,240
+The next thing that's going to really make this animation come to life is to stagger each tile by the same amount of delay to make this waterfully appear effect.
+
+107
+00:08:08,240 --> 00:08:10,480
+And this is going to really take it to the next level.
+
+108
+00:08:10,480 --> 00:08:11,280
+I'll see you there.
+

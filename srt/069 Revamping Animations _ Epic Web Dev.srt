@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,360
+All right, this is the last step of the last exercise.
+
+2
+00:00:03,360 --> 00:00:06,720
+The last thing that we want to port over from JavaScript to CSS
+
+3
+00:00:06,720 --> 00:00:11,040
+is the keyframe animation definition and the animations definitions.
+
+4
+00:00:11,040 --> 00:00:13,520
+You can see right now that everything is looking pretty good,
+
+5
+00:00:13,520 --> 00:00:16,560
+but if I refresh, we don't have our role reveal
+
+6
+00:00:16,560 --> 00:00:18,960
+and we don't have our slide animations
+
+7
+00:00:18,960 --> 00:00:20,800
+because they haven't been ported yet.
+
+8
+00:00:20,800 --> 00:00:23,600
+And this is what you're going to do in this last segment.
+

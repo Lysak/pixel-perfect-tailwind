@@ -1,0 +1,252 @@
+1
+00:00:00,000 --> 00:00:06,160
+All right, so here in the logo.map, I am going to grab the second argument as the index.
+
+2
+00:00:06,160 --> 00:00:11,200
+And so this is going to give me the array index or the loop index.
+
+3
+00:00:11,200 --> 00:00:16,960
+And just to show you that inside the li item before the anchor tag here, I will just output this index.
+
+4
+00:00:16,960 --> 00:00:21,840
+And so now we can see clearly 0, 1, 2, 3, 4, 5, 6, 7, 8, just like we were hoping.
+
+5
+00:00:21,840 --> 00:00:29,120
+So now we can use that number value to progressively increase an animation delay.
+
+6
+00:00:29,120 --> 00:00:32,080
+So we can have a value of let's say 1 second.
+
+7
+00:00:32,080 --> 00:00:37,840
+And if we multiply that by the loop index, the first would be 0 times 1 second, 0 second.
+
+8
+00:00:37,840 --> 00:00:42,080
+And then 1 times 1 second, 1 second, 2 seconds, 3 seconds, 4 seconds.
+
+9
+00:00:42,080 --> 00:00:43,360
+And really that's all we need.
+
+10
+00:00:43,360 --> 00:00:46,640
+So like I said, we could use JavaScript to make the calculation.
+
+11
+00:00:46,640 --> 00:00:53,040
+But let's try to pass that value to CSS somehow so that we can do the calculation with a calc function in CSS.
+
+12
+00:00:53,040 --> 00:00:56,640
+I'll scroll back up here where we have the list item.
+
+13
+00:00:56,640 --> 00:01:02,160
+And the way we're going to pass that index to the CSS is by using a style attribute
+
+14
+00:01:02,160 --> 00:01:07,040
+where we're going to define a CSS variable named loop index or something like this.
+
+15
+00:01:07,040 --> 00:01:10,000
+And then we can consume that in a CSS calc function.
+
+16
+00:01:10,000 --> 00:01:10,880
+Check this out.
+
+17
+00:01:10,880 --> 00:01:12,640
+So I'll get rid of the comment here.
+
+18
+00:01:12,640 --> 00:01:16,400
+And before the class name, I'll pass a style attribute.
+
+19
+00:01:16,400 --> 00:01:18,640
+And we want to define a CSS variable.
+
+20
+00:01:18,640 --> 00:01:22,000
+So it will be named starting with two dashes.
+
+21
+00:01:22,000 --> 00:01:24,640
+And let's call it loop index.
+
+22
+00:01:24,640 --> 00:01:28,080
+And the value for that is going to be the index.
+
+23
+00:01:28,080 --> 00:01:31,760
+And yes, I will pass these funky React CSS properties.
+
+24
+00:01:31,760 --> 00:01:38,320
+So we're grabbing the index here from the loop and then we're passing it and sending it as a loop index CSS variable.
+
+25
+00:01:38,320 --> 00:01:42,000
+The reason we have this is because otherwise TypeScript is not happy.
+
+26
+00:01:42,000 --> 00:01:45,360
+By adding as React CSS properties, we make it happy again.
+
+27
+00:01:45,360 --> 00:01:50,000
+So now that we have defined this CSS variable in the style attribute,
+
+28
+00:01:50,000 --> 00:01:53,520
+we can consume that CSS variable in our class name.
+
+29
+00:01:53,520 --> 00:01:54,240
+Check this out.
+
+30
+00:01:54,240 --> 00:02:00,640
+I will go with our arbitrary property that you've seen before, animation delay.
+
+31
+00:02:00,640 --> 00:02:03,200
+And here we're going to use a calc function.
+
+32
+00:02:03,920 --> 00:02:09,200
+And so let's say we want to increment the delay by one second with each style like we were saying before.
+
+33
+00:02:09,200 --> 00:02:14,480
+I will go one second time var dash dash loop index.
+
+34
+00:02:14,480 --> 00:02:19,520
+So we're setting the animation delay to a value which is one second times the loop index.
+
+35
+00:02:19,520 --> 00:02:21,760
+So one second times zero is zero.
+
+36
+00:02:21,760 --> 00:02:24,080
+One second time one is one, etc.
+
+37
+00:02:24,080 --> 00:02:28,400
+So we should be able to see each style wait one second before revealing.
+
+38
+00:02:28,400 --> 00:02:31,920
+Obviously that's a little too long, but it's a good way to check that it works.
+
+39
+00:02:31,920 --> 00:02:32,720
+Oh, and one more thing.
+
+40
+00:02:32,720 --> 00:02:38,400
+We don't want to do this animation staggered delay if the user doesn't want motion.
+
+41
+00:02:38,400 --> 00:02:43,360
+So let's wrap this in a motion safe guard like so.
+
+42
+00:02:43,360 --> 00:02:47,840
+So that's the staggered delay also only happens if the user has not checked the
+
+43
+00:02:47,840 --> 00:02:49,840
+prefers reduce motion setting.
+
+44
+00:02:49,840 --> 00:02:50,560
+And have a look.
+
+45
+00:02:50,560 --> 00:02:53,200
+I'm going to refresh the page and check this out.
+
+46
+00:02:53,200 --> 00:02:56,080
+One second, one second, one second.
+
+47
+00:02:56,080 --> 00:02:58,000
+Obviously this is way too slow,
+
+48
+00:02:58,000 --> 00:03:02,560
+but you can see the animation delay is being staggered and works properly.
+
+49
+00:03:02,560 --> 00:03:06,880
+So we're going to remove the loop index number on top of each tile
+
+50
+00:03:06,880 --> 00:03:08,560
+and speed it up quite a bit.
+
+51
+00:03:08,560 --> 00:03:10,720
+And it's going to look magnifique.
+
+52
+00:03:10,720 --> 00:03:11,280
+All right.
+
+53
+00:03:11,280 --> 00:03:14,640
+So down there, I have my index that I can remove.
+
+54
+00:03:14,640 --> 00:03:17,280
+I can also remove this whole comment here.
+
+55
+00:03:17,280 --> 00:03:22,560
+And instead of having one second, let's have 0.07 seconds.
+
+56
+00:03:22,560 --> 00:03:24,400
+So it's much quicker.
+
+57
+00:03:24,400 --> 00:03:25,600
+And now check this out.
+
+58
+00:03:25,600 --> 00:03:28,720
+When I refresh, we have this bubbly, bouncy,
+
+59
+00:03:28,720 --> 00:03:31,280
+almost like raindrops falling onto the screen.
+
+60
+00:03:31,280 --> 00:03:32,880
+And I think it looks super nice.
+
+61
+00:03:32,880 --> 00:03:33,120
+All right.
+
+62
+00:03:33,120 --> 00:03:34,160
+I hope you enjoyed this.
+
+63
+00:03:34,160 --> 00:03:36,080
+I had fun building this and let's move
+

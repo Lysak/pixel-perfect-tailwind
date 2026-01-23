@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:05,320
+The reason the logo is flush to the top here is from a legacy class that we had for our flex container.
+
+2
+00:00:05,320 --> 00:00:12,200
+We had items start and in grid here, item start is going to make the element line up to the top of the cell.
+
+3
+00:00:12,840 --> 00:00:13,480
+Here's what I mean.
+
+4
+00:00:13,600 --> 00:00:16,060
+Here we had said Excel item start.
+
+5
+00:00:16,400 --> 00:00:29,980
+And the reason we had done this is because we had the text center aligned with items.
+
+6
+00:00:30,000 --> 00:00:32,080
+We actually want to remove that class.
+
+7
+00:00:32,080 --> 00:00:33,900
+So I will delete that.
+
+8
+00:00:34,240 --> 00:00:38,340
+And you can see that now the logo sits perfectly centered within the cell, which is what we want.
+
+9
+00:00:38,340 --> 00:00:41,000
+Now why is this not center aligned?
+
+10
+00:00:41,000 --> 00:00:45,740
+And the reason is we had some margin top applied to it, as you can see here.
+
+11
+00:00:46,000 --> 00:00:47,300
+And the same happens with the paragraph.
+
+12
+00:00:47,300 --> 00:00:49,760
+We were controlling the spacing with margins.
+
+13
+00:00:49,760 --> 00:00:52,100
+And so we need to get rid of these margins now.
+
+14
+00:00:52,100 --> 00:00:53,760
+So I remove that.
+
+15
+00:00:54,320 --> 00:00:58,360
+And on the H1 tag here, we have margin top 6.
+
+16
+00:00:58,740 --> 00:01:03,460
+And we want at the Excel breakpoint to remove it with margin top 0.
+
+17
+00:01:04,140 --> 00:01:04,740
+Look at this.
+
+18
+00:01:04,860 --> 00:01:06,100
+Now it's perfectly centered.
+
+19
+00:01:22,100 --> 00:01:28,140
+And funnily enough, it almost looks better with the grid lines on because it reinforces the fact that things are perfectly aligned.
+
+20
+00:01:28,340 --> 00:01:34,000
+So I feel like one of these fancy mesh grid lines pattern background effect here would look really nice.
+
+21
+00:01:34,220 --> 00:01:35,160
+You know what I'm talking about.
+
+22
+00:01:35,160 --> 00:01:41,520
+I think having a few lines that can reinforce the fact that things are aligned perfectly would look superb on this design.
+
+23
+00:01:41,880 --> 00:01:42,900
+Anyway, I'm rambling now.
+
+24
+00:01:42,900 --> 00:01:45,540
+I hope you enjoyed this segment and you've learned a thing or two.
+
+25
+00:01:45,900 --> 00:01:46,260
+Congratulations.
+
+26
+00:01:46,720 --> 00:01:47,340
+You've done great.
+

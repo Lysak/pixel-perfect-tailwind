@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:09,560
+Alright, so I am in the logos.ts file and in the logos array for each object I will add a column property as well as a row property.
+
+2
+00:00:09,560 --> 00:00:15,040
+So starting with remix, you'll see it sits on the top left of the art directed grid.
+
+3
+00:00:15,040 --> 00:00:17,800
+So the coordinates here would be 1 and 1.
+
+4
+00:00:17,800 --> 00:00:21,600
+So the column is 1 and the row is 1 as well.
+
+5
+00:00:21,600 --> 00:00:29,900
+I'll copy that and then for fly.io, the column is still going to be the first column but the row is going to move to row number 2.
+
+6
+00:00:29,900 --> 00:00:32,200
+So here column 1, row 2.
+
+7
+00:00:32,200 --> 00:00:34,640
+Let's do one more to make sure that everyone understands.
+
+8
+00:00:34,640 --> 00:00:36,960
+So we'll take here the prettier logo.
+
+9
+00:00:36,960 --> 00:00:43,840
+So prettier is going to be in the last column 1, 2, 3, 4, 5 and then the row 1, 2, 3.
+
+10
+00:00:43,840 --> 00:00:46,000
+So column 5, row 3.
+
+11
+00:00:46,000 --> 00:00:47,380
+And so I think you get the hang of it.
+
+12
+00:00:47,380 --> 00:00:50,580
+So I'll do a little magic trick and jump into the future.
+
+13
+00:00:50,580 --> 00:00:53,440
+Wow, it works.
+
+14
+00:00:53,440 --> 00:01:05,640
+We now have all the coordinates in place and we are able to use these in the next step to style the elements and place them in the columns and rows as we want.
+
+15
+00:01:05,640 --> 00:01:06,980
+Let's do this next.
+
+16
+00:01:06,980 --> 00:01:36,960
+Thank you.
+

@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,000
+All right, you've reached the last step of this subgrid segment.
+
+2
+00:00:03,000 --> 00:00:07,680
+All we want to do in this one is make sure that the logo is perfectly centered within its cell,
+
+3
+00:00:07,680 --> 00:00:11,520
+the title is also vertically centered, and so is the paragraph.
+
+4
+00:00:11,520 --> 00:00:14,480
+This should be pretty straightforward. You've got this.
+

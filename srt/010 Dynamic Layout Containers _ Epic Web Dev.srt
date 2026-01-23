@@ -1,0 +1,252 @@
+1
+00:00:00,000 --> 00:00:04,920
+All right, let's dive in. So we have this long comment here telling us about the two wrapping div
+
+2
+00:00:04,920 --> 00:00:11,520
+and I will place these divs after the comments, so here. And just as a reminder, the first div
+
+3
+00:00:11,520 --> 00:00:18,180
+is the overall container and then the layout container that contains both the main sections
+
+4
+00:00:18,180 --> 00:00:23,180
+of our design. I'll just create two nested divs first and then we'll go about styling them. So div,
+
+5
+00:00:23,640 --> 00:00:30,380
+div, and I'll move the closing divs at the end here after the ul. All right, so going back to the top,
+
+6
+00:00:30,480 --> 00:00:36,020
+the first div is a full page container that needs to have a minimum the full screen height,
+
+7
+00:00:36,500 --> 00:00:42,240
+center the children, and then handle horizontal and vertical padding according to Figma. So let's look
+
+8
+00:00:42,240 --> 00:00:48,700
+at the container here and you can see the horizontal padding is 16, which in Tailwind divided by 4
+
+9
+00:00:48,700 --> 00:00:56,940
+translates to level 4 and the vertical padding is 64. So this is quick math level 16 and Tailwind is
+
+10
+00:00:56,940 --> 00:01:01,880
+going to make you very good at tables of four and it's a good thing. So I'll just start with this
+
+11
+00:01:12,240 --> 00:01:19,360
+64 pixels. And you can see that spacing that has been created around our entire page at the top and
+
+12
+00:01:19,360 --> 00:01:26,620
+the bottom. Next, we want to center our content vertically and horizontally and so we can set it as
+
+13
+00:01:26,620 --> 00:01:34,760
+a grid and then say place items center to center it vertically and horizontally with one class.
+
+14
+00:01:35,180 --> 00:01:39,260
+It's sort of hard to tell what's happening here, but if I turn the grid lines in the dev tools,
+
+15
+00:01:39,260 --> 00:01:46,040
+you'll see that we have this grid, which currently only has one single child, which is this nested div.
+
+16
+00:01:46,560 --> 00:01:53,100
+And so the centering is not very clear, but believe me, it's happening. So we've taken care of the full
+
+17
+00:01:53,100 --> 00:01:59,320
+page container. We still need to make sure it has the minimum full screen height. And so that makes a
+
+18
+00:01:59,320 --> 00:02:04,200
+little bit hard to tell with all the images that are taking more than the full screen. So what I can do
+
+19
+00:02:04,200 --> 00:02:10,540
+here is for a second comment out this logo list and we'll just have one ally that says hello, just so we can see
+
+20
+00:02:10,540 --> 00:02:16,260
+that currently the grid will not use at least the full height of the screen, but only the space that it needs.
+
+21
+00:02:16,260 --> 00:02:24,980
+I can go back to the parent grid here and add minimum height of screen for a hundred percent viewport height.
+
+22
+00:02:25,440 --> 00:02:31,440
+And you can see that now it will take the amount that it needs, including the padding, horizontal and vertical.
+
+23
+00:02:31,440 --> 00:02:43,840
+A quick note here, we use the VH unit and you may have heard about the new dynamic viewport units that take care of the possible Chrome UI, like the address bar or a button tab.
+
+24
+00:02:44,200 --> 00:02:54,640
+Let me show you the Tailwind documentation, actually. Tailwind CSS. If I search for DVH here, there is a very good example of this dynamic viewport height.
+
+25
+00:02:54,640 --> 00:03:05,620
+So HDVH will use 100% DVH instead of just VH. And you can see that here it's aware that the top of the UI is covered by the address bar.
+
+26
+00:03:05,620 --> 00:03:13,080
+But as we scroll, it will fill up more of the space once it can. You have the minimum and maximum viewport height.
+
+27
+00:03:13,280 --> 00:03:21,040
+So large viewport height, which is always the full height. So if there is a bit of the UI taken by the address bar,
+
+28
+00:03:21,040 --> 00:03:28,920
+it's going to overflow below because it's always the full height. And then the minimum or the small viewport height is the opposite.
+
+29
+00:03:29,320 --> 00:03:35,320
+It fills the whole space when the nav bar is here. But if we scroll, it's not going to fill up the entire space.
+
+30
+00:03:35,760 --> 00:03:40,400
+And I thought I'd show you these examples from the Tailwind docs because they're really good at showing the difference.
+
+31
+00:03:40,720 --> 00:03:43,920
+So most of the time, this is the ideal use case.
+
+32
+00:03:43,920 --> 00:03:54,240
+We don't really need it here. But if you wanted to refactor this minH screen, which is VH, you could use instead minH DVH,
+
+33
+00:03:54,240 --> 00:03:58,240
+which will do the same but using these dynamic viewport height units.
+
+34
+00:03:58,720 --> 00:04:01,360
+And if I close the docs here, we still have the same.
+
+35
+00:04:01,640 --> 00:04:05,080
+All right. So this is our page container, the main wrapping div.
+
+36
+00:04:05,360 --> 00:04:09,880
+And I believe we have covered everything that we need so we can remove that comment.
+
+37
+00:04:10,240 --> 00:04:15,860
+And next, we're going to tackle the inner wrapper, which is going to be a common parent to both the sections.
+
+38
+00:04:16,100 --> 00:04:22,140
+You could use Flexbox here. But I think for such a nice predictable layout structure,
+
+39
+00:04:22,140 --> 00:04:29,420
+CSS Grid is great. And it's also going to be really good at switching to a two column layout when we add a second column to our grid.
+
+40
+00:04:30,100 --> 00:04:35,140
+So I will make this child parent. Maybe I can add a little comment. Layout container.
+
+41
+00:04:35,540 --> 00:04:40,860
+It's also going to be a grid. And so now you can see the nested grid inside.
+
+42
+00:04:41,180 --> 00:04:47,620
+-end. We want this grid to have this gap at the mobile design of 48 pixels between the two sections.
+
+43
+00:04:47,620 --> 00:04:54,380
+So here, 48 is going to be level 12, 12 times 4, 48 in Tailwind.
+
+44
+00:04:54,380 --> 00:04:58,660
+So let's go with gap 12. You can see 48 pixels.
+
+45
+00:04:59,100 --> 00:05:05,080
+And now there's an obvious problem. Instead of creating a gap between the content and the unordered list,
+
+46
+00:05:05,240 --> 00:05:09,600
+we've created a gap between each element inside the content section.
+
+47
+00:05:09,940 --> 00:05:15,400
+This is what this comment is here for. We want all of this to be a common child.
+
+48
+00:05:15,400 --> 00:05:20,500
+And to do so, we can wrap these elements together inside a div like so.
+
+49
+00:05:20,980 --> 00:05:27,680
+So now our inner layout grid has one row for the content section and one row for the logo list.
+
+50
+00:05:27,680 --> 00:05:31,480
+And it's a good time to bring back the images instead of this hello here.
+
+51
+00:05:31,600 --> 00:05:35,480
+So let's get rid of that and uncomment our list here.
+
+52
+00:05:35,980 --> 00:05:38,040
+And things are starting to look pretty good.
+
+53
+00:05:38,940 --> 00:05:42,920
+I can get rid of the comment here since we've done our content wrapper.
+
+54
+00:05:43,640 --> 00:05:51,020
+And so we have our layout grid that contains now two children cells, the content and the logo list.
+
+55
+00:05:51,300 --> 00:05:54,460
+-end. We have a gap of 12, but we haven't centered the children.
+
+56
+00:05:54,460 --> 00:05:58,020
+So once again, we can go with place items center.
+
+57
+00:05:58,020 --> 00:06:02,800
+And now it's going to try center the grid contents vertically and horizontally.
+
+58
+00:06:03,460 --> 00:06:04,880
+Let's get rid of this comment.
+
+59
+00:06:05,320 --> 00:06:10,160
+And you know what? We had this fragment originally because we did not have a common parent element.
+
+60
+00:06:10,520 --> 00:06:13,660
+But now that we have the wrapping div, we can get rid of the fragment.
+
+61
+00:06:14,060 --> 00:06:16,660
+And with that, we are good with our structural layout.
+
+62
+00:06:16,840 --> 00:06:22,000
+And in the next sections, we can go about styling the content section and the logo list here.
+
+63
+00:06:22,320 --> 00:06:23,640
+Good job. Let's keep going.
+

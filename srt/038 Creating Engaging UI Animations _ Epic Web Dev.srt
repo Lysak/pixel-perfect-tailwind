@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:04,400
+We're gonna have a lot of fun in this exercise and add animations to our UI.
+
+2
+00:00:04,400 --> 00:00:06,800
+This is the end result we're going for.
+
+3
+00:00:06,800 --> 00:00:13,040
+So I don't know about you, but when I see animations like this, I instantly start thinking of JavaScript animation.
+
+4
+00:00:13,040 --> 00:00:17,000
+Some library like GSAP or Framer Motion can do that really well.
+
+5
+00:00:17,340 --> 00:00:23,300
+But believe it or not, here we're going to use exclusively CSS keyframe animations to achieve this result.
+
+6
+00:00:23,700 --> 00:00:29,800
+We're going to start small with simple Enter animations, then enhance that with a cool role reveal effect on the logo tiles.
+
+7
+00:00:29,800 --> 00:00:36,460
+And then we're going to crank it to 11 with a staggered animation delay that's going to make it look like a waterfall entry and look super cool.
+
+8
+00:00:36,460 --> 00:00:47,120
+But while saying that, we're also going to respect users that have said prefers reduced motion in their OS settings to make sure that we don't force an effect that can feel jarring to some people.
+
+9
+00:00:47,340 --> 00:00:51,420
+We'll have a nice simple fade-in replacement for those who prefer reduced motion.
+
+10
+00:00:51,420 --> 00:00:52,580
+I think it's going to be great.
+
+11
+00:00:52,760 --> 00:00:54,420
+So strapping, there's a lot of work.
+
+12
+00:00:54,420 --> 00:00:55,580
+Let's get into it.
+

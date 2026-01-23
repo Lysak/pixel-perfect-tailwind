@@ -1,0 +1,144 @@
+1
+00:00:00,000 --> 00:00:03,640
+It's time to configure our Tailwind theme to be aligned with our design file.
+
+2
+00:00:03,640 --> 00:00:09,040
+As mentioned earlier, we have these custom colors, and we have these custom font sizes and breakpoints,
+
+3
+00:00:09,040 --> 00:00:14,320
+and we want to make sure that all of these are codified in the Tailwind theme so that we can use
+
+4
+00:00:14,320 --> 00:00:17,640
+utilities that apply perfectly and specifically for this project.
+
+5
+00:00:17,640 --> 00:00:23,000
+In a way, we want to use Tailwind to create a bespoke custom CSS framework that feels like
+
+6
+00:00:23,000 --> 00:00:26,040
+it's been designed specifically for this Figma file.
+
+7
+00:00:26,040 --> 00:00:30,360
+You're going to do most of your work in the Tailwind config file, the JavaScript file that is,
+
+8
+00:00:30,360 --> 00:00:32,520
+and I want to make a note on that point.
+
+9
+00:00:32,520 --> 00:00:37,000
+In Tailwind CSS version 4, you can configure your theme directly in CSS.
+
+10
+00:00:37,000 --> 00:00:41,080
+If you're working on a v3 project, you still have to use the JavaScript config file.
+
+11
+00:00:41,080 --> 00:00:46,280
+The JS config is not going anywhere in v4, it'll still be supported, so if you want to port a
+
+12
+00:00:46,280 --> 00:00:49,960
+project from v3 to v4, you can still use the JS config.
+
+13
+00:00:49,960 --> 00:00:54,040
+With that in mind, in this workshop we're going to use the JavaScript configuration,
+
+14
+00:00:54,040 --> 00:00:56,360
+assuming some folks are still on v3.
+
+15
+00:00:56,360 --> 00:01:02,520
+But in the last segment of the workshop, we're going to port everything to v4 and the CSS configuration,
+
+16
+00:01:02,520 --> 00:01:08,280
+so you can see what it takes to port a project from a JavaScript config file to a CSS config file
+
+17
+00:01:08,280 --> 00:01:09,480
+if you need to do that.
+
+18
+00:01:09,480 --> 00:01:13,320
+So if you're taking this workshop, but you're already on version 4 of Tailwind,
+
+19
+00:01:13,320 --> 00:01:16,200
+rest assured that the JavaScript config file still works,
+
+20
+00:01:16,200 --> 00:01:20,040
+and also at the last step, we'll take all of our JavaScript configuration
+
+21
+00:01:20,040 --> 00:01:27,000
+and move it to CSS to be compatible or like best practice first party approach of Tailwind v4.
+
+22
+00:01:27,000 --> 00:01:30,840
+I just wanted to make sure that this is perfectly clear because this is sort of a big deal,
+
+23
+00:01:30,840 --> 00:01:34,840
+but for the whole workshop here, we are going to work in JavaScript,
+
+24
+00:01:34,840 --> 00:01:39,480
+go with it. Just know that at the end we will port all of that stuff to CSS.
+
+25
+00:02:04,840 --> 00:02:08,680
+And then add the class to the body tag.
+
+26
+00:02:08,680 --> 00:02:16,600
+You will also extend the font size object to add the 4.5 and 5.5 Excel font sizes,
+
+27
+00:02:16,600 --> 00:02:20,360
+which are defined here and down here.
+
+28
+00:02:20,360 --> 00:02:25,480
+So the first number is the font size and the second number is the line height.
+
+29
+00:02:26,120 --> 00:02:33,320
+So here 2.625 rem for the font size and 1.15 as a unit less value for the line height.
+
+30
+00:02:33,320 --> 00:02:40,120
+And pro tip, make sure you do not forget to update your content array to make sure everything works properly.
+
+31
+00:02:40,120 --> 00:02:45,080
+And once you've done all of this, to verify that our new token values in the theme work,
+
+32
+00:02:45,080 --> 00:02:49,960
+what we're going to do is wrap the word epic here. Let me make it a little bit bigger.
+
+33
+00:02:49,960 --> 00:02:54,840
+So yeah, we're going to wrap this epic word in a span that has the highlight color,
+
+34
+00:02:54,840 --> 00:02:59,880
+so it looks like this. That'll happen in the app.tsx file right there.
+
+35
+00:02:59,880 --> 00:03:03,640
+And if that works, that means our new custom utilities are set up properly
+
+36
+00:03:03,640 --> 00:03:09,400
+and we're ready to go with the bills. Good luck.
+

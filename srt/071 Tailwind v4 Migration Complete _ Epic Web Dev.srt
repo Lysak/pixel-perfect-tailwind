@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:08,840
+You have done it! You have converted our Tailwind CSS version 3 JavaScript configuration to Tailwind CSS version 4 CSS configuration.
+
+2
+00:00:08,840 --> 00:00:14,600
+Both are really useful ways to configure your theme. If you use Tailwind version 4, you'll be able to choose,
+
+3
+00:00:14,600 --> 00:00:22,080
+but I think it's recommended to move to CSS as much as you can. If you're using version 3, the JavaScript configuration still rules.
+
+4
+00:00:22,080 --> 00:00:26,080
+I hope you really enjoyed this and you should be proud of yourself, you've done great!
+

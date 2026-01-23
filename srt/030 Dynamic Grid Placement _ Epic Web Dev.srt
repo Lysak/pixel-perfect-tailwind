@@ -1,0 +1,264 @@
+1
+00:00:00,000 --> 00:00:04,400
+Now it's likely that you might think, well, I can probably do something like this.
+
+2
+00:00:04,400 --> 00:00:09,600
+Col start and instead of the hardcoded 3, go because I have access to it logo.
+
+3
+00:00:09,600 --> 00:00:14,960
+So logo.column and here row start logo.row.
+
+4
+00:00:14,960 --> 00:00:20,640
+And that sounds like a good idea, but if I save, you can see that it's not doing its thing at all.
+
+5
+00:00:20,640 --> 00:00:23,600
+It is still just flowing top to bottom, left to right,
+
+6
+00:00:23,600 --> 00:00:29,920
+and we've lost the dynamic placement. And so what happens is the Just-In-Time engine is not capable
+
+7
+00:00:29,920 --> 00:00:36,000
+or by design does not want to evaluate your code and try to work out what the value is,
+
+8
+00:00:36,000 --> 00:00:41,120
+because it would have to do this in JavaScript, but also in PHP, in Go, in Ruby,
+
+9
+00:00:41,120 --> 00:00:44,400
+and all the programming languages that Tailwind can be used in.
+
+10
+00:00:44,400 --> 00:00:49,680
+And so instead, the Just-In-Time engine, by design, only reads everything as plain text.
+
+11
+00:00:49,680 --> 00:00:56,320
+It wants to see the entire class string in one bit to consider it and generate the CSS for it.
+
+12
+00:00:56,320 --> 00:01:00,160
+In other words, here it sees col start something and it's like,
+
+13
+00:01:00,160 --> 00:01:03,200
+I don't know this class, I'm not going to generate anything.
+
+14
+00:01:03,200 --> 00:01:10,080
+And it's certainly not going to generate permutation for 1, 2, 3, 4, 5, and here for 1, 2, 3, 4, 5, 6.
+
+15
+00:01:10,080 --> 00:01:13,600
+So does it mean that you can't do dynamic styles with Tailwind?
+
+16
+00:01:13,600 --> 00:01:18,080
+No, it doesn't. It just means that you have to have a slightly different approach about it.
+
+17
+00:01:18,080 --> 00:01:25,120
+One solution could be to go in your Tailwind config file, there is a safe list option that you can
+
+18
+00:01:25,120 --> 00:01:30,560
+define where you can pass a series of utility classes that you want to generate even if they're
+
+19
+00:01:30,560 --> 00:01:39,600
+not present in the template. So we could go col start 1, col start 2, 3, 4, 5, and then
+
+20
+00:01:39,600 --> 00:01:46,720
+row start 1, 2, 3, 4, 5, 6. And wow, look at this, this is actually working.
+
+21
+00:01:46,720 --> 00:01:51,600
+But as you can imagine, if there was a lot more possible permutation, this safe list would get out
+
+22
+00:01:51,600 --> 00:01:58,880
+of hands. Although you can use regular expressions if I search for safe list. So we've done something
+
+23
+00:01:58,880 --> 00:02:05,120
+like this here, but if I scroll down you can see that we can have a pattern of red, green, blue, 100,
+
+24
+00:02:05,120 --> 00:02:16,960
+200, 300. So we could upgrade our setup to a pattern of col start and then 1, 2, 3, 4, 5, separated by pipes.
+
+25
+00:02:16,960 --> 00:02:21,520
+Let's put that on one line and have the exact same thing. Give it to me, copilot. Thank you.
+
+26
+00:02:22,240 --> 00:02:28,480
+And that would replace all of this. So that still works and it's kind of nice, but in general,
+
+27
+00:02:28,480 --> 00:02:33,680
+I try to avoid using safe list, but of course it's there and it's a useful tool when you need it. But
+
+28
+00:02:33,680 --> 00:02:39,280
+let's remove that. This is going to break our design once again. And instead in this exercise,
+
+29
+00:02:39,280 --> 00:02:44,400
+we're going to use the style lookup directories pattern. Before I forget, let me remove these
+
+30
+00:02:44,400 --> 00:02:50,480
+dynamic classes that do not work here. And I'll go to the top of the file. I will remove all
+
+31
+00:02:51,520 --> 00:02:59,280
+here and for the column classes object, which is now very unhappy, I will provide a key for each
+
+32
+00:02:59,280 --> 00:03:06,000
+possible value. So I'll go 1 and it's column classes. So at the Excel breakpoint, I want to go
+
+33
+00:03:06,000 --> 00:03:12,640
+col start 1. And at this point, I'm pretty sure that copilot is going to understand what I'm trying to do.
+
+34
+00:03:12,640 --> 00:03:19,280
+And sure enough, it does. Let's see if it stops at 5 because I know it should stop at...
+
+35
+00:03:19,280 --> 00:03:25,840
+Ah, come on! See the really cool thing here? As soon as I added the 6, it's going to tell me,
+
+36
+00:03:25,840 --> 00:03:31,040
+you can't pass property of 6. It should be 1, 2, 3, 4, 5. And that's the beauty of this TypeScript
+
+37
+00:03:31,040 --> 00:03:36,960
+record here. You don't have to think about it, but it's really giving you these guard rails,
+
+38
+00:03:36,960 --> 00:03:41,360
+which is really important because we want to make sure that every possible style is covered
+
+39
+00:03:41,360 --> 00:03:47,280
+and we don't have like impossible states that are covered. So let's get rid of the 6. And in the same
+
+40
+00:03:47,280 --> 00:03:55,280
+way, if number 4 was missing, now it would tell me here that you are missing number 4. So that is our
+
+41
+00:03:55,280 --> 00:04:02,640
+column classes object. And we're going to do the exact same for the row classes object. So 1,
+
+42
+00:04:02,640 --> 00:04:14,640
+let's see if copilot knows. Row start 1, yes. 2, 3, 4, 5. I hope it stops at 6 and doesn't go to 7.
+
+43
+00:04:14,640 --> 00:04:20,480
+Well done! It's learned from the mistake. Good job! So we have these lookup objects set up,
+
+44
+00:04:20,480 --> 00:04:29,120
+and now we can go and consume our clsx function. Let me get rid of all the comments. There was a lot of
+
+45
+00:04:29,120 --> 00:04:34,240
+concepts in here, so I thought I'd add plenty of comments to make sure that if you don't know
+
+46
+00:04:34,240 --> 00:04:41,440
+TypeScript or how clsx or merging classes works, you're still not lost. This is a Tailwind CSS workshop,
+
+47
+00:04:41,440 --> 00:04:47,520
+and I want to keep the focus on Tailwind. So whenever we go into stuff like dynamic styles and TypeScript,
+
+48
+00:04:47,520 --> 00:04:52,240
+I want to make sure that this is not blocking you from progressing. All right, so let's scroll down.
+
+49
+00:04:52,240 --> 00:05:01,600
+And how are we going to do this dynamic thing? So the li element is the parentmost wrapper for each
+
+50
+00:05:01,600 --> 00:05:07,040
+style, and this is where we're going to add this class name, and we want this dynamic style. So here,
+
+51
+00:05:07,040 --> 00:05:14,080
+I will use my clsx function, and I can merge multiple classes. So I will reach the appropriate
+
+52
+00:05:14,080 --> 00:05:21,520
+column class based on the logo.column number. And I can go column classes, and then with the
+
+53
+00:05:21,520 --> 00:05:32,240
+bracket syntax, use the logo.column value. And so if the logo.column is 2, it's going to grab
+
+54
+00:05:32,240 --> 00:05:40,560
+column classes 2, which is Excel called start 2. So this is how you achieve this visible entire text
+
+55
+00:05:40,560 --> 00:05:46,640
+string that the just-in-time engine can read. It sees that, and so it generates it, but then you can
+
+56
+00:05:46,640 --> 00:05:53,280
+still achieve dynamic styles by doing it this way. And then let's go on multiple lines here. We will do
+
+57
+00:05:53,280 --> 00:06:02,960
+the same for row classes and logo.row. And I believe by doing this, we should have everything working
+
+58
+00:06:02,960 --> 00:06:10,720
+perfectly. And yes, it does. Let me remove the grid lines for a second. And this is exactly what we want.
+
+59
+00:06:10,720 --> 00:06:16,720
+And to prove you that this is not faked or magic trick, let's take the tailwind logo and move it
+
+60
+00:06:16,720 --> 00:06:23,280
+to the top here. So we'll keep column 3, but we'll change row to 1. So let's go in logos.ts,
+
+61
+00:06:23,280 --> 00:06:29,360
+and we're going to find tailwind. So column 3, let's switch the row to 1,
+
+62
+00:06:32,960 --> 00:06:38,720
+and we'll see it at the bottom right with column 5 and row 6, the last column, the last row.
+
+63
+00:06:38,720 --> 00:06:43,440
+And now it should be right there at the bottom. So as you can see, we have complete control through
+
+64
+00:06:43,440 --> 00:06:49,040
+the placement of each logo tile with a simple coordinate system. We're using JavaScript and
+
+65
+00:06:49,040 --> 00:06:56,640
+TypeScript to empower us to generate some simple tailwind CSS classes. And I think that's super powerful
+
+66
+00:06:56,640 --> 00:07:04,400
+and super useful.
+

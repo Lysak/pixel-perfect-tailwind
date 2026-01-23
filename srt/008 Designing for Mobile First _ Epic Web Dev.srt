@@ -1,0 +1,200 @@
+1
+00:00:00,000 --> 00:00:02,740
+All right, it's time to dive into the design implementation.
+
+2
+00:00:02,740 --> 00:00:06,600
+In this exercise, we're going to focus only on the mobile design.
+
+3
+00:00:06,600 --> 00:00:10,600
+So looking at the Figma file, I'm talking about the one on the left here.
+
+4
+00:00:10,600 --> 00:00:14,200
+And before we think about doing responsive adjustments for the breakpoints,
+
+5
+00:00:14,200 --> 00:00:17,700
+we're really going to try nail down the mobile version of the design.
+
+6
+00:00:17,700 --> 00:00:20,100
+We're going to break things down in three segments.
+
+7
+00:00:20,100 --> 00:00:23,600
+We're going to have one segment for what I call the content section,
+
+8
+00:00:23,600 --> 00:00:26,100
+which is the logo, heading and paragraph.
+
+9
+00:00:26,100 --> 00:00:30,400
+In another segment, we'll look at the list of logo, the logo tiles here.
+
+10
+00:00:30,400 --> 00:00:32,300
+But before we do both of these,
+
+11
+00:00:32,300 --> 00:00:34,800
+we need to think about the structural layout of the page.
+
+12
+00:00:34,800 --> 00:00:38,200
+Now, I know I just said to not worry about the other breakpoints,
+
+13
+00:00:38,200 --> 00:00:42,000
+but looking at how the design evolves throughout the breakpoints
+
+14
+00:00:42,000 --> 00:00:45,800
+actually gives us some insights on how we should structure things.
+
+15
+00:00:45,800 --> 00:00:48,800
+It's pretty clear that we have a section on top and bottom
+
+16
+00:00:48,800 --> 00:00:50,800
+all the way to that breakpoint,
+
+17
+00:00:50,800 --> 00:00:54,000
+which if I open the sidebar is the LG breakpoint.
+
+18
+00:00:54,000 --> 00:00:58,200
+But then at the XL breakpoint, we switch to a side-by-side layout.
+
+19
+00:00:58,200 --> 00:01:02,300
+So to me, this screams that we're going to have some sort of flex or grid container,
+
+20
+00:01:02,300 --> 00:01:05,500
+which is stacking vertically and then horizontally.
+
+21
+00:01:05,500 --> 00:01:09,400
+To be able to better study the sort of layout that the designers had in mind,
+
+22
+00:01:09,400 --> 00:01:11,400
+we can turn on dev mode here.
+
+23
+00:01:11,400 --> 00:01:15,500
+And this is going to give us a lot of insights on the different sort of containers
+
+24
+00:01:15,500 --> 00:01:16,900
+and the spacing between them.
+
+25
+00:01:16,900 --> 00:01:22,200
+Like here, you can see there is a 96 pixel gap between the left and right side.
+
+26
+00:01:22,200 --> 00:01:25,900
+Let me hide the sidebars so we have more space to work with.
+
+27
+00:01:25,900 --> 00:01:28,400
+Let's go to the first one here, the one we're building.
+
+28
+00:01:28,400 --> 00:01:30,700
+And actually, I'll bring back the left sidebar.
+
+29
+00:01:30,700 --> 00:01:33,600
+So if we look at our mobile breakpoint here,
+
+30
+00:01:33,600 --> 00:01:36,600
+we have that container that seems to be the main wrapper.
+
+31
+00:01:36,600 --> 00:01:39,000
+That could be a div that wraps the entire UI.
+
+32
+00:01:39,000 --> 00:01:41,700
+Inside of it, we have a layout wrapper,
+
+33
+00:01:41,700 --> 00:01:46,800
+which seems to be the common parent to the content section I was mentioning,
+
+34
+00:01:46,800 --> 00:01:48,400
+and then the logo list.
+
+35
+00:01:48,400 --> 00:01:54,000
+So again, this could be probably a div with a class of either flex or grid.
+
+36
+00:01:54,000 --> 00:01:57,000
+And then inside of that, we have the two common children,
+
+37
+00:01:57,000 --> 00:01:59,000
+which is the content and logo list.
+
+38
+00:01:59,000 --> 00:02:02,900
+So I feel like inspecting the structure of the layout in Figma,
+
+39
+00:02:02,900 --> 00:02:07,500
+if it's done well, is really helpful to recreate the same approach in code.
+
+40
+00:02:07,500 --> 00:02:10,300
+So we have one outer div and then one inner div,
+
+41
+00:02:10,300 --> 00:02:13,900
+which is a parent wrapper for these two elements.
+
+42
+00:02:13,900 --> 00:02:16,900
+This is going to carry through the whole way.
+
+43
+00:02:16,900 --> 00:02:21,800
+And at the Excel breakpoint, this is just going to flip side by side.
+
+44
+00:02:21,800 --> 00:02:24,400
+But once again, we have the container, the layout,
+
+45
+00:02:24,400 --> 00:02:27,300
+which is the common parent for the logo list and the content.
+
+46
+00:02:27,300 --> 00:02:27,900
+All right.
+
+47
+00:02:27,900 --> 00:02:33,800
+So once you work that out, you're going to focus solely on the mobile version of the design for now,
+
+48
+00:02:33,800 --> 00:02:40,700
+and try to replicate as close as possible the typography here and then the logo list.
+
+49
+00:02:40,700 --> 00:02:42,600
+That's what you're going to do in this exercise.
+
+50
+00:02:42,600 --> 00:02:45,100
+Good luck, have fun, and I'll see you on the other end.
+

@@ -1,0 +1,224 @@
+1
+00:00:00,000 --> 00:00:02,680
+Welcome to the Pixel Perfect Tailwind Workshop.
+
+2
+00:00:02,680 --> 00:00:05,880
+I'm so excited that you decided to join me on this adventure
+
+3
+00:00:05,880 --> 00:00:08,640
+and before anything else, I want to say a big thank you.
+
+4
+00:00:08,640 --> 00:00:11,520
+In this workshop, we're going to implement a real-world redesign
+
+5
+00:00:11,520 --> 00:00:15,120
+of the EpicStack website's homepage starting from scratch.
+
+6
+00:00:15,120 --> 00:00:19,960
+We'll work from this Figma file, which contains designs for five different screen sizes
+
+7
+00:00:19,960 --> 00:00:27,360
+as well as some information about things like colors, font sizes, typography, and interactions.
+
+8
+00:00:27,360 --> 00:00:31,800
+We're going for a pixel-perfect implementation here and we'll fact-check our work
+
+9
+00:00:31,800 --> 00:00:34,280
+by taking a screenshot of the Figma design
+
+10
+00:00:34,280 --> 00:00:38,960
+and then laying it over our browser rendering to see how closely we match up.
+
+11
+00:00:38,960 --> 00:00:43,320
+To set up our project for success, we'll start by configuring the Tailwind theme
+
+12
+00:00:43,320 --> 00:00:47,280
+with the various colors, the font family, the font sizes, etc.,.
+
+13
+00:00:47,280 --> 00:00:48,840
+according to the design specs.
+
+14
+00:00:48,840 --> 00:00:51,480
+We'll also write completely unstyled HTML markup
+
+15
+00:00:51,480 --> 00:00:54,480
+before we even think about the design implementation.
+
+16
+00:00:54,480 --> 00:01:00,560
+We'll then start to design our homepage and we will start with the mobile design first.
+
+17
+00:01:00,560 --> 00:01:04,440
+So we'll make sure that this version of the design lines perfectly
+
+18
+00:01:04,440 --> 00:01:07,560
+and then work our way up using an approach that lines up really well
+
+19
+00:01:07,560 --> 00:01:09,680
+with Tailwind's mobile-first philosophy.
+
+20
+00:01:09,680 --> 00:01:14,600
+After that, we'll cater for all the subtle and not subtle design changes
+
+21
+00:01:17,280 --> 00:01:20,800
+multiple passes to make sure that everything goes through the fine comb.
+
+22
+00:01:20,800 --> 00:01:24,040
+So maybe we'll start with the spacing between elements.
+
+23
+00:01:24,040 --> 00:01:26,320
+We'll also cover different font sizes
+
+24
+00:01:26,320 --> 00:01:32,320
+and make sure that we really take care of every little detail for each breakpoint.
+
+25
+00:01:32,320 --> 00:01:36,720
+Once we're done with this, we'll scaffold this fancy art-directed grid
+
+26
+00:01:36,720 --> 00:01:38,520
+you can see here at the Excel breakpoint,
+
+27
+00:01:38,520 --> 00:01:40,920
+which is one of the most unique part of our design.
+
+28
+00:01:40,920 --> 00:01:45,120
+So this might look daunting at first, but you'll see that it's actually pretty easy
+
+29
+00:01:45,120 --> 00:01:47,200
+thanks to the powers of CSS Grid.
+
+30
+00:01:47,200 --> 00:01:49,360
+At this point, our design will be almost complete,
+
+31
+00:01:49,360 --> 00:01:54,320
+but we want to make sure that we do not forget the interaction hover and focus states
+
+32
+00:01:54,320 --> 00:01:56,800
+as they are defined in the Figma spec.
+
+33
+00:01:56,800 --> 00:02:01,920
+So you can see the text hover and focus tiles as well as the logo tiles hover and focus tiles.
+
+34
+00:02:01,920 --> 00:02:04,720
+And at that point, our design would technically be complete.
+
+35
+00:02:04,720 --> 00:02:07,200
+We could stop there, but we're not going to.
+
+36
+00:02:07,200 --> 00:02:09,120
+We don't want to settle for just good enough.
+
+37
+00:02:09,120 --> 00:02:12,960
+Nope. We want to wow the designers and add a lot of little delight
+
+38
+00:02:12,960 --> 00:02:15,840
+that they may not expect but will definitely enjoy.
+
+39
+00:02:15,840 --> 00:02:20,480
+We'll start by adding subtle Enter animations so that the page load feels extra polished.
+
+40
+00:02:20,480 --> 00:02:24,720
+We'll then tackle an ambitious staggered role reveal effect on the logo grid,
+
+41
+00:02:24,720 --> 00:02:25,760
+one step at a time.
+
+42
+00:02:25,760 --> 00:02:28,240
+Again, pretty scary stuff, or so it seems,
+
+43
+00:02:28,240 --> 00:02:31,120
+but you'll see that you'll be able to understand all the moving parts
+
+44
+00:02:31,120 --> 00:02:33,360
+and acquire new animation superpowers.
+
+45
+00:02:33,360 --> 00:02:36,320
+Again, we could stop right there, but let's keep pushing.
+
+46
+00:02:36,320 --> 00:02:41,120
+How about using the fancy CSS subgrid to align both the logo tiles
+
+47
+00:02:41,120 --> 00:02:43,680
+and the text contents to a common parent grid.
+
+48
+00:02:43,680 --> 00:02:46,480
+This is a pretty cool technique and should give you lots of ideas
+
+49
+00:02:46,480 --> 00:02:49,600
+if you want to push the design even further after the workshop.
+
+50
+00:02:49,600 --> 00:02:53,520
+And finally, we'll take all our JavaScript Tailwind theme configuration
+
+51
+00:02:53,520 --> 00:02:57,280
+and move it to the Tailwind version 4 CSS theme configuration.
+
+52
+00:02:57,280 --> 00:02:59,680
+This process will help you understand the differences
+
+53
+00:02:59,680 --> 00:03:03,280
+between both JS and CSS Tailwind theme configurations,
+
+54
+00:03:03,280 --> 00:03:07,680
+so you can be fluent in both V3 and V4 Tailwind projects.
+
+55
+00:03:07,680 --> 00:03:11,040
+Alright, we've got a lot to do, I hope you're ready to have some fun.
+
+56
+00:03:11,040 --> 00:03:14,240
+Enough talking, let's jump into the first exercise.
+

@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:05,640
+This last exercise is going to take us one step closer to this sort of flagship design of this workshop,
+
+2
+00:00:05,640 --> 00:00:07,980
+this art-directed grid of logos.
+
+3
+00:00:08,380 --> 00:00:14,760
+Right now we have this free-flowing wrapping flex container that just spreads the tiles as their space for them
+
+4
+00:00:14,760 --> 00:00:19,660
+and then moves to the next line, but we want to structure that into a predictable grid
+
+5
+00:00:19,660 --> 00:00:22,520
+that we're then going to be able to coordinate like we want.
+
+6
+00:00:22,520 --> 00:00:27,380
+So in this exercise you're going to convert this flex wrapper into a grid
+
+7
+00:00:27,380 --> 00:00:32,980
+and you're going to give the grid an explicit number of columns and rows so we can organize our tiles.
+
+8
+00:00:32,980 --> 00:00:40,960
+So we are going to want one, two, three, four, five columns and one, two, three, four, five, six rows
+
+9
+00:00:40,960 --> 00:00:46,860
+and also we want to change the flow of the tiles from top to bottom and then left to right
+
+10
+00:00:46,860 --> 00:00:50,000
+instead of going from left to right and top to bottom.
+
+11
+00:00:50,000 --> 00:00:54,060
+So you could see here we had remix and then fly and SQLite going to the right
+
+12
+00:00:54,060 --> 00:00:57,980
+and here we have remix, fly and SQLite going to the bottom.
+
+13
+00:00:58,180 --> 00:01:01,020
+You've got this, good luck, see you on the next slide.
+

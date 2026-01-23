@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:06,120
+Fantastic stuff. Honestly, I feel like if we stopped right there and shipped that to the browser and showed the designers,
+
+2
+00:00:06,120 --> 00:00:08,880
+they would already be thrilled and super happy with the work.
+
+3
+00:00:08,880 --> 00:00:16,920
+But we're going to crank it up to the next level and add things like animation and subgrid alignment to really push it to the next level.
+
+4
+00:00:16,920 --> 00:00:21,120
+But before we do that, we're going to take a break, stretch our legs, stretch our arms,
+
+5
+00:00:21,120 --> 00:00:25,320
+take a deep breath, drink some water, do all the good stuff away from the computer.
+
+6
+00:00:25,320 --> 00:00:28,320
+And I will see you back after that break. Let's do it.
+

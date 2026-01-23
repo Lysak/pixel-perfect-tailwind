@@ -1,0 +1,448 @@
+1
+00:00:00,000 --> 00:00:04,740
+All right, so I'll start by defining our container with multiple sections here.
+
+2
+00:00:04,740 --> 00:00:09,100
+And so these are the two layout containers that we've created in the previous lesson.
+
+3
+00:00:09,100 --> 00:00:14,540
+And here is the common parent to all our content section over here.
+
+4
+00:00:14,540 --> 00:00:16,700
+Here we can add class names.
+
+5
+00:00:16,700 --> 00:00:19,100
+And like we did before, we could use grid here.
+
+6
+00:00:19,100 --> 00:00:21,600
+And let me turn on the grid line so we see what we're doing.
+
+7
+00:00:21,600 --> 00:00:24,560
+But this time we want to turn on the new grid, this one.
+
+8
+00:00:24,560 --> 00:00:26,400
+And maybe I'll turn off the other ones.
+
+9
+00:00:26,400 --> 00:00:28,640
+And let me refresh the page to have a different color.
+
+10
+00:00:29,520 --> 00:00:30,480
+Yep, I like that one.
+
+11
+00:00:30,480 --> 00:00:34,640
+Fun fact, in Chrome, every time you refresh the page, the grid lines show up with a different color.
+
+12
+00:00:34,640 --> 00:00:36,560
+And we could handle our section like this.
+
+13
+00:00:36,560 --> 00:00:39,200
+But you can also use flexbox if you prefer.
+
+14
+00:00:39,200 --> 00:00:41,120
+So I could change this to flex.
+
+15
+00:00:41,120 --> 00:00:47,280
+Obviously this is going to stack stuff horizontally, but then I can go flex, call to make it vertical.
+
+16
+00:00:47,280 --> 00:00:51,520
+Once again, we can turn on some visual helpers from the dev tools for the flex content.
+
+17
+00:00:51,520 --> 00:00:51,920
+And, in the container container.
+
+18
+00:00:51,920 --> 00:00:53,600
+And that will work mostly the same.
+
+19
+00:00:53,600 --> 00:00:56,480
+I would myself use grid most of the time.
+
+20
+00:00:56,480 --> 00:01:01,360
+I always have that rule that if something has a predictable amount of space it needs to use,
+
+21
+00:01:01,360 --> 00:01:02,720
+I like to use grid.
+
+22
+00:01:02,720 --> 00:01:06,320
+But if I want something to flow and use whatever space it needs,
+
+23
+00:01:06,320 --> 00:01:09,600
+usually I reach for flexbox for something that kind of spreads.
+
+24
+00:01:09,600 --> 00:01:14,400
+And then the next element goes after it and uses the space that it needs in a more fluid way.
+
+25
+00:01:14,400 --> 00:01:19,920
+Regardless of the approach, flex or grid, what we want to do is now horizontally center our elements.
+
+26
+00:01:19,920 --> 00:01:23,520
+And so here in the flexbox context, we've switched to flex call.
+
+27
+00:01:23,520 --> 00:01:27,440
+So the way to horizontally center things is with align items.
+
+28
+00:01:27,440 --> 00:01:32,320
+So I can go items center and this should put things in the center.
+
+29
+00:01:32,320 --> 00:01:35,280
+Now you can see that the paragraph is actually left aligned.
+
+30
+00:01:35,280 --> 00:01:39,920
+But it's completely normal because our paragraph is actually taking the whole width.
+
+31
+00:01:39,920 --> 00:01:42,160
+And then the text inside it is left aligned.
+
+32
+00:01:42,160 --> 00:01:44,720
+If we look at the h1, it's not using the full width.
+
+33
+00:01:44,720 --> 00:01:48,640
+But if that text was much longer, the exact same thing would happen.
+
+34
+00:01:48,640 --> 00:01:51,520
+The element would span across the whole width and then left aligned.
+
+35
+00:01:51,520 --> 00:01:55,680
+So what we need to do to guard against this, and we don't really know the length of the
+
+36
+00:01:55,680 --> 00:01:57,280
+headline or the paragraph.
+
+37
+00:01:57,280 --> 00:02:01,360
+So maybe on the parent element, we want to align the text center.
+
+38
+00:02:01,360 --> 00:02:04,560
+We could do this on the h1 and the p tag.
+
+39
+00:02:04,560 --> 00:02:08,480
+But instead we can do it on the common parent here, text center.
+
+40
+00:02:08,480 --> 00:02:13,040
+And this will center the text itself within the element.
+
+41
+00:02:13,040 --> 00:02:16,080
+And so no matter how long it is, it'll look centered.
+
+42
+00:02:16,080 --> 00:02:18,880
+I can remove my gibberish here on the heading.
+
+43
+00:02:18,880 --> 00:02:21,360
+And you can see we are at a nice place.
+
+44
+00:02:21,360 --> 00:02:26,240
+We're going to take another sneak peek into the future and into the bigger screens.
+
+45
+00:02:26,240 --> 00:02:29,840
+Just to realize that something happened to this content section.
+
+46
+00:02:29,840 --> 00:02:37,360
+It seems to be max width clamped to a width of 448 pixels width.
+
+47
+00:02:37,360 --> 00:02:43,440
+You can see even when the screen gets larger, we don't have a width going larger than 448.
+
+48
+00:02:43,440 --> 00:02:44,800
+And this kind of makes sense.
+
+49
+00:02:44,800 --> 00:02:48,480
+We don't really want the paragraph tag to be super long on one line
+
+50
+00:02:59,840 --> 00:03:03,440
+if the text was longer, it would keep growing and growing.
+
+51
+00:03:03,440 --> 00:03:09,440
+And so we're going to try to respect this max width of 448 pixels.
+
+52
+00:03:09,440 --> 00:03:14,240
+And we can go for a max width on the wrapper here, max width.
+
+53
+00:03:14,240 --> 00:03:17,120
+And you can see the numbers here growing.
+
+54
+00:03:17,120 --> 00:03:20,960
+We have all these options, but we also have small, medium.
+
+55
+00:03:20,960 --> 00:03:22,160
+And what do you know?
+
+56
+00:03:22,160 --> 00:03:25,280
+Medium is 448 pixels exactly.
+
+57
+00:03:25,280 --> 00:03:30,800
+I guess the designers have looked at the values in the tailwind theme and kind of tried to play with it.
+
+58
+00:03:30,800 --> 00:03:31,520
+Good job!
+
+59
+00:03:31,520 --> 00:03:32,560
+That makes our job easy.
+
+60
+00:03:32,560 --> 00:03:36,240
+So now if I save this and I go wide once again,
+
+61
+00:03:36,240 --> 00:03:41,520
+it should stop growing after it reaches this max width MD, which is perfect.
+
+62
+00:03:41,520 --> 00:03:44,160
+And with that, we have style our container.
+
+63
+00:03:44,160 --> 00:03:45,200
+It has a max width.
+
+64
+00:03:45,200 --> 00:03:50,080
+It is horizontally centered, so we can get rid of all of that.
+
+65
+00:03:50,080 --> 00:03:52,320
+And now we can focus on the next thing,
+
+66
+00:03:52,320 --> 00:03:55,920
+which is the typography and spacing between elements.
+
+67
+00:03:55,920 --> 00:03:58,880
+When you think about spacing in the context of flex or grid,
+
+68
+00:03:58,880 --> 00:04:02,960
+your mind might instantly go to the gap property, which is super useful.
+
+69
+00:04:02,960 --> 00:04:04,640
+But here, look at what happens.
+
+70
+00:04:04,640 --> 00:04:10,000
+The spacing or the gap between the first two elements and the next two is not the same.
+
+71
+00:04:10,000 --> 00:04:13,360
+We have 24 pixels between the logo and the heading,
+
+72
+00:04:13,360 --> 00:04:16,080
+and then 16 pixels only between here and there.
+
+73
+00:04:22,320 --> 00:04:52,320
+
+
+74
+00:04:52,320 --> 00:05:06,080
+And now we have the correct amount of spacing applied via a margin, which is great.
+
+75
+00:05:06,080 --> 00:05:12,480
+So the last thing we need to worry about is the font size, font weight, font color, etc.
+
+76
+00:05:12,480 --> 00:05:14,080
+And we should be good to go.
+
+77
+00:05:14,080 --> 00:05:20,720
+And just to make sure the logo here is set to size 20, which is 80 pixels by 80 pixels.
+
+78
+00:05:20,720 --> 00:05:23,520
+So let's just quickly verify that that's the case.
+
+79
+00:05:23,520 --> 00:05:26,400
+And yep, 80 by 80 is what we want here.
+
+80
+00:05:26,400 --> 00:05:27,280
+So we good.
+
+81
+00:05:42,480 --> 00:05:44,000
+So let's go to the text and let's go to the sizes.
+
+82
+00:05:44,000 --> 00:05:46,080
+So base is 16 pixels.
+
+83
+00:05:46,080 --> 00:05:47,600
+LG is 18.
+
+84
+00:05:47,600 --> 00:05:49,280
+We got to go to 36.
+
+85
+00:05:49,280 --> 00:05:55,920
+And look at this text for Excel is 36 pixels and 40 pixels line height, exactly like we want.
+
+86
+00:05:55,920 --> 00:05:58,480
+And then we can change the font weight with font.
+
+87
+00:05:58,480 --> 00:06:00,960
+And you can see a thin, extra light.
+
+88
+00:06:00,960 --> 00:06:04,160
+And we want 500, which is font medium light.
+
+89
+00:06:04,160 --> 00:06:07,920
+So in terms of colors, I believe this is black and highlights.
+
+90
+00:06:07,920 --> 00:06:09,440
+So we should be good to go.
+
+91
+00:06:09,440 --> 00:06:11,120
+Yep, black and highlights.
+
+92
+00:06:11,120 --> 00:06:14,720
+And so next for the paragraph at the mobile screen,
+
+93
+00:06:14,720 --> 00:06:20,000
+it looks like the font size is the base size, 16 pixels by 24 line height,
+
+94
+00:06:20,000 --> 00:06:21,840
+which is also Tailwind's default.
+
+95
+00:06:21,840 --> 00:06:24,640
+The font weight is 400, which is also the default.
+
+96
+00:06:24,640 --> 00:06:26,560
+But we need to change the color.
+
+97
+00:06:26,560 --> 00:06:29,120
+So the link itself is black.
+
+98
+00:06:29,120 --> 00:06:34,080
+But then the text has that custom color here, which is the light gray.
+
+99
+00:06:34,080 --> 00:06:36,720
+And if you remember from defining colors,
+
+100
+00:06:36,720 --> 00:06:41,120
+it is actually mapped to Tailwind's slate 600.
+
+101
+00:06:41,120 --> 00:06:43,520
+You can see the matching hex number, see?
+
+102
+00:06:43,520 --> 00:06:47,360
+So we can essentially set our text color to slate 600,
+
+103
+00:07:06,720 --> 00:07:08,480
+the hover style of the link later.
+
+104
+00:07:08,480 --> 00:07:13,440
+So we'll just make it look like it should on idle state when it's not being interacted with.
+
+105
+00:07:13,440 --> 00:07:17,280
+So the text color will be text slate, remember,
+
+106
+00:07:36,720 --> 00:07:42,560
+if we happen to do a screenshot test where we overlay the Figma design over our browser rendering,
+
+107
+00:07:42,560 --> 00:07:44,480
+we should have a perfect match.
+
+108
+00:07:44,480 --> 00:07:46,640
+And with that, we can move to the next step,
+
+109
+00:07:46,640 --> 00:07:50,320
+which is styling the list item, the logo tiles here.
+
+110
+00:07:50,320 --> 00:08:09,840
+boingrawny toểnke czy services are provided,
+
+111
+00:08:09,840 --> 00:08:14,720
+Jollywood andkäu important,
+
+112
+00:08:14,720 --> 00:08:17,440
+Reporter out, what is that?
+

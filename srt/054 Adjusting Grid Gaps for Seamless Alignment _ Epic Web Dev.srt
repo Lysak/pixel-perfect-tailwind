@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:04,080
+I promised you this was not going to be too complicated. Let's dive in.
+
+2
+00:00:04,080 --> 00:00:07,040
+Now that our parent grid is controlling the grid rows,
+
+3
+00:00:07,040 --> 00:00:12,680
+this gap is way too big and we want to make it match the gap of the tiles grid,
+
+4
+00:00:12,680 --> 00:00:15,720
+which is level four. This one is, I believe, 24.
+
+5
+00:00:15,720 --> 00:00:19,160
+So we want to keep this horizontal gap here the same,
+
+6
+00:00:19,160 --> 00:00:23,320
+but we want to change the vertical gap, the gap Y to match the value.
+
+7
+00:00:23,320 --> 00:00:28,480
+So this is our parent grid, which is the one that now controls the cells.
+
+8
+00:00:28,480 --> 00:00:31,040
+And we have that gap 24 at Excel.
+
+9
+00:00:31,040 --> 00:00:38,360
+So we want to keep that for the X axis like this, but we want to do Excel Gap Y level four.
+
+10
+00:00:38,800 --> 00:00:41,720
+And this is now going to be very satisfying. Check this out.
+
+11
+00:00:42,280 --> 00:00:45,400
+Boom. Everything is now lined up super well.
+
+12
+00:00:45,600 --> 00:00:49,360
+Obviously the top two are still stretching out because of the content here.
+
+13
+00:00:49,560 --> 00:00:53,840
+But once we start working on that content and placing it in the right places in the
+
+14
+00:00:53,840 --> 00:00:57,160
+parent grid, everything is going to line up perfectly.
+

@@ -1,0 +1,100 @@
+1
+00:00:00,000 --> 00:00:04,680
+This next step is going to be awesome as we're going to add the stagger reveal to our animation.
+
+2
+00:00:04,980 --> 00:00:09,980
+So instead of all loading at the same time, we're going to slowly but surely stagger each tile
+
+3
+00:00:09,980 --> 00:00:15,880
+so they all load one after the other in sequence in a really nice waterfall looking effect.
+
+4
+00:00:15,880 --> 00:00:18,100
+And there's really nothing magic here.
+
+5
+00:00:18,380 --> 00:00:23,100
+All we need to do is take the animation delay and make it slightly bigger tile after tile.
+
+6
+00:00:23,300 --> 00:00:26,580
+And you've already seen how to do this with the animation delay property.
+
+7
+00:00:26,940 --> 00:00:30,580
+Do you know how you can target with CSS the third child with nth child 3?
+
+8
+00:00:30,980 --> 00:00:36,660
+So technically, CSS has the capability of figuring out what rank a child is in a list.
+
+9
+00:00:36,660 --> 00:00:41,940
+But unfortunately, as of right now, we are not able to use that information to, for example,
+
+10
+00:00:42,080 --> 00:00:46,980
+do something like calculate an animation delay based on the ranking of the child,
+
+11
+00:00:46,980 --> 00:00:50,000
+which would be super handy for what we're trying to do.
+
+12
+00:00:50,220 --> 00:00:55,080
+There's a draft proposal which was open in 2019 that is linked in the description for this exercise.
+
+13
+00:00:55,440 --> 00:00:56,100
+Go check it out.
+
+14
+00:00:56,160 --> 00:00:58,440
+And it looks like this might land at some point.
+
+15
+00:00:58,680 --> 00:01:02,080
+But for now, we're going to have to use a tiny bit of JavaScript
+
+16
+00:01:02,080 --> 00:01:06,360
+just to grab the information of what rank in the list each tile is.
+
+17
+00:01:06,560 --> 00:01:12,160
+So what you got to do here in this logo.map loop is grab the loop index,
+
+18
+00:01:12,280 --> 00:01:14,040
+which can be passed as a second parameter.
+
+19
+00:01:14,040 --> 00:01:19,020
+And then you're going to use that to somehow calculate an incremental value
+
+20
+00:01:19,020 --> 00:01:22,320
+for the animation delay so that we can stagger our tiles.
+
+21
+00:01:22,760 --> 00:01:24,120
+There's a few ways to go around it.
+
+22
+00:01:24,300 --> 00:01:27,880
+But try to make your implementation with as little JavaScript as possible.
+
+23
+00:01:28,200 --> 00:01:30,580
+Really just use JS to grab the loop index
+
+24
+00:01:30,580 --> 00:01:33,640
+and then somehow pass it to something that CSS can use.
+
+25
+00:01:34,000 --> 00:01:34,460
+Good luck.
+

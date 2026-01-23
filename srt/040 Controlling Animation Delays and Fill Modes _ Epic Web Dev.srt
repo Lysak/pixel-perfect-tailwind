@@ -1,0 +1,556 @@
+1
+00:00:00,000 --> 00:00:03,800
+We're going to start by defining a keyframes animation in our Tailwind config.
+
+2
+00:00:03,800 --> 00:00:08,520
+Remember, in Tailwind version 4, this configuration is going to move to the CSS file.
+
+3
+00:00:08,780 --> 00:00:12,660
+And at the end of this workshop, we're going to port our work we're doing now in the JS config
+
+4
+00:00:12,660 --> 00:00:13,980
+into the CSS config.
+
+5
+00:00:14,220 --> 00:00:16,560
+So here's the Tailwind config file in TypeScript.
+
+6
+00:00:16,560 --> 00:00:22,260
+And here you can see that we ask to create the slide top, slide up or slide top.
+
+7
+00:00:22,460 --> 00:00:26,020
+Well, let's call it slide top as it's how it's referred here.
+
+8
+00:00:26,400 --> 00:00:28,600
+We're going to create a new keyframes definition.
+
+9
+00:00:28,600 --> 00:00:33,960
+And the way you do this is open the keyframes key in the config file.
+
+10
+00:00:34,260 --> 00:00:39,440
+And then each keyframe animation will have a key named after the keyframe.
+
+11
+00:00:39,560 --> 00:00:41,380
+So here we want slide top.
+
+12
+00:00:41,380 --> 00:00:43,100
+You can call it slide up if you want.
+
+13
+00:00:43,100 --> 00:00:46,940
+At the 0% keyframe or we can also call it from.
+
+14
+00:00:46,940 --> 00:00:48,980
+We want the element to be transparent.
+
+15
+00:00:48,980 --> 00:00:50,400
+So opacity 0.
+
+16
+00:00:50,700 --> 00:00:54,700
+And fun fact, you can see that TypeScript is going to tell us that it needs to be a string.
+
+17
+00:00:54,940 --> 00:00:59,020
+This is something that is commonly mistaken in a lot of Tailwind config files.
+
+18
+00:00:59,160 --> 00:01:05,540
+But here, because we use a TS file and we try to satisfy the config type, it's going to yell
+
+19
+00:01:16,940 --> 00:01:21,800
+here and we're going to push it down with translate Y by 20 pixels.
+
+20
+00:01:21,800 --> 00:01:24,480
+And here Copilot knows exactly what we're doing.
+
+21
+00:01:24,480 --> 00:01:28,360
+We want to transform it to translate Y is---0.
+
+22
+00:01:28,360 --> 00:01:34,580
+So to sum up, we start transparent and 20 pixels lower and then go up and fade in nicely.
+
+23
+00:01:34,580 --> 00:01:37,000
+So this is just the keyframes definition.
+
+24
+00:01:37,000 --> 00:01:43,620
+And then we also need to define an animation that essentially consumes, let me scroll down,
+
+25
+00:01:43,880 --> 00:01:44,620
+that keyframe.
+
+26
+00:01:44,940 --> 00:01:48,620
+You can call it completely differently, but we'll also call it slide top.
+
+27
+00:01:48,740 --> 00:01:50,160
+But this could call be woof.
+
+28
+00:01:50,340 --> 00:01:55,400
+What matters is that it consumes the actual, as you can see here, slide top keyframe.
+
+29
+00:01:55,560 --> 00:01:58,800
+And this keyframe needs to match the ones defined here.
+
+30
+00:01:58,900 --> 00:02:01,340
+But let's call it slide top as well.
+
+31
+00:02:01,340 --> 00:02:09,460
+So animation slide top will create an animate-slide top utility that is going to use the slide
+
+32
+00:02:09,460 --> 00:02:16,120
+keyframe and go from 2 over 0.3 seconds with the ease out easing curve.
+
+33
+00:02:16,540 --> 00:02:18,060
+So we have done this.
+
+34
+00:02:18,440 --> 00:02:21,660
+I will leave that comment here because we need to take care of that later.
+
+35
+00:02:21,800 --> 00:02:28,000
+But let's try to implement what we've got, the slide top animation using the slide top keyframe.
+
+36
+00:02:28,000 --> 00:02:31,840
+My expectation is we have a new animate-slide top utility available.
+
+37
+00:02:32,260 --> 00:02:34,400
+And so we can go in app.tsx.
+
+38
+00:02:34,580 --> 00:02:39,060
+As it's suggested, we can add that slide top animation that we've created.
+
+39
+00:02:39,440 --> 00:02:40,680
+So here, animate.
+
+40
+00:02:41,300 --> 00:02:48,500
+And you can see the default tailwind animation and our new slide top utility that uses the slide top keyframes.
+
+41
+00:02:48,820 --> 00:02:49,300
+Very cool.
+
+42
+00:02:49,300 --> 00:02:51,880
+And as I refresh, look at the logo here.
+
+43
+00:02:52,800 --> 00:02:55,620
+Starts down, fades in beautifully.
+
+44
+00:02:56,180 --> 00:03:02,520
+So we're going to add the same animate slide top utility to the H1 and the paragraph.
+
+45
+00:03:02,520 --> 00:03:06,800
+Here and here.
+
+46
+00:03:07,280 --> 00:03:11,440
+And now when we refresh, all three animate, which is super cool.
+
+47
+00:03:11,740 --> 00:03:30,020
+But remember we
+
+48
+00:03:32,520 --> 00:03:33,140
+comment here.
+
+49
+00:03:33,520 --> 00:03:38,200
+And you might think, because tailwind has a delay utility,
+
+50
+00:03:38,200 --> 00:03:41,960
+you might think that delay 300 is going to do what we want.
+
+51
+00:03:41,960 --> 00:03:46,140
+But notice that is a transition delay and not an animation delay.
+
+52
+00:03:46,140 --> 00:03:49,800
+In other words, it applies to transition like this hover rotation.
+
+53
+00:03:49,800 --> 00:03:53,920
+So you could delay the rotation of this hover effect here.
+
+54
+00:03:53,920 --> 00:04:01,640
+And matter of fact, let me go down to the anchor tag here, where we have our hover rotate and go delay 300.
+
+55
+00:04:01,640 --> 00:04:09,660
+And when I hover, you can see that there is a slight delay before the animation occurs and on leave as well.
+
+56
+00:04:09,660 --> 00:04:10,900
+Let me undo this.
+
+57
+00:04:39,660 --> 00:04:42,460
+And now we have our animation delay just like we want.
+
+58
+00:04:42,460 --> 00:04:45,180
+And of course, you could also go 0.3s.
+
+59
+00:04:45,480 --> 00:04:46,780
+This will have the same result.
+
+60
+00:04:47,160 --> 00:04:56,380
+Any CSS valid unit is going to work because these brackets are literally an escape hatch into any CSS syntax that you want.
+
+61
+00:04:56,420 --> 00:04:59,440
+It's just a way to write CSS on the fly.
+
+62
+00:04:59,640 --> 00:05:03,280
+Create this funky looking class, but generating exactly a CSS that you want.
+
+63
+00:05:03,280 --> 00:05:09,600
+And I often joke that Tailwind CSS supports every single CSS property under the sun, even the ones that don't exist yet.
+
+64
+00:05:09,760 --> 00:05:11,400
+I even made a fun video about this.
+
+65
+00:05:11,680 --> 00:05:12,560
+But this is why.
+
+66
+00:05:12,800 --> 00:05:16,300
+These arbitrary properties are like on-demand custom CSS.
+
+67
+00:05:16,620 --> 00:05:18,240
+You don't always have to use this.
+
+68
+00:05:18,340 --> 00:05:22,140
+There is nothing wrong with writing CSS in a CSS file or creating a plugin.
+
+69
+00:05:22,540 --> 00:05:24,080
+But I think this is really useful.
+
+70
+00:05:24,240 --> 00:05:26,360
+And here, that's a perfect use case for what we want.
+
+71
+00:05:26,500 --> 00:05:26,720
+All right.
+
+72
+00:05:26,760 --> 00:05:32,000
+So this is going to add a delay in our animation, but you will see that we have a problem.
+
+73
+00:05:33,280 --> 00:05:34,040
+Uh-oh.
+
+74
+00:05:34,300 --> 00:05:42,200
+So you can see the Epic Stack headline is delayed by 300 milliseconds, but it's already showing before it starts animating.
+
+75
+00:05:42,720 --> 00:05:46,520
+And then after 300 milliseconds, it starts its animation.
+
+76
+00:05:47,040 --> 00:05:53,440
+And turns out we need to configure something else to our animation, and it's called the Animation Fill Mode.
+
+77
+00:05:53,440 --> 00:06:02,440
+So just like we did an arbitrary property here for the delay, we can do animation fill mode backwards.
+
+78
+00:06:03,960 --> 00:06:06,380
+And now when I refresh, beautiful.
+
+79
+00:06:06,560 --> 00:06:14,480
+You can see that the Epic Stack headline is stuck at the from keyframe, which is 0% opacity, and translate it down.
+
+80
+00:06:14,480 --> 00:06:19,040
+And then when the delay happens, it eases into its final form.
+
+81
+00:06:19,180 --> 00:06:20,580
+So we're going to do the exact same.
+
+82
+00:06:20,580 --> 00:06:50,580
+I'll copy these two properties from the H1 tag, and we're going to paste them on the paragraph as well, but change the delay from 0.3.
+
+83
+00:06:50,580 --> 00:07:01,780
+Let's take the H1 tag, and to illustrate the friction we're going to face, I'm going to redefine the same animation, animate slide top, at the small breakpoint.
+
+84
+00:07:01,780 --> 00:07:07,440
+So here we're on mobile, below the small breakpoint, and you can see the animation and delay work fine.
+
+85
+00:07:07,660 --> 00:07:16,280
+But if I grow past the small breakpoint, it looks like we have lost our animation delay, and the animation triggers immediately.
+
+86
+00:07:17,720 --> 00:07:26,420
+And if I inspect what is happening with our animation here, we're going to look at the small animation slide top class that we've just added.
+
+87
+00:07:26,420 --> 00:07:33,940
+And if you look just below, animation fill mode backwards has been overridden, and so has the animation delay.
+
+88
+00:07:34,340 --> 00:07:34,600
+Uh-oh.
+
+89
+00:07:35,060 --> 00:07:35,560
+Why is that?
+
+90
+00:07:35,880 --> 00:07:38,420
+Well, let's toggle the animation shorthand.
+
+91
+00:07:38,620 --> 00:07:44,460
+When you just use animation, it's a shorthand property to define a lot of different CSS animation properties.
+
+92
+00:07:44,860 --> 00:07:46,840
+Duration, timing function, delay, iteration.
+
+93
+00:07:46,840 --> 00:07:48,700
+And would you look at this.
+
+94
+00:07:48,700 --> 00:07:54,700
+Every property that is not defined explicitly inside the animation shorthand
+
+95
+00:07:54,700 --> 00:07:57,200
+will be reset to its initial value.
+
+96
+00:07:57,340 --> 00:08:04,540
+So the animation delay is reset to zero seconds, and the animation fill mode is reset to none.
+
+97
+00:08:04,920 --> 00:08:11,480
+That's a problem, and this is exactly why we are losing the delay on our animation.
+
+98
+00:08:11,980 --> 00:08:13,760
+So why is that a frustration?
+
+99
+00:08:13,840 --> 00:08:19,440
+Well, plain and simple, every single time that you redefine an animation at a breakpoint,
+
+100
+00:08:19,820 --> 00:08:23,200
+you are going to wipe out these definitions.
+
+101
+00:08:23,200 --> 00:08:30,160
+There's a way to work around it, and it is to duplicate these and prefix them at the small breakpoint.
+
+102
+00:08:30,160 --> 00:08:38,740
+So when we redefine the animation, we redefine these to override the default initial values at that small breakpoint.
+
+103
+00:08:38,940 --> 00:08:45,640
+And now if I refresh, this is going to work again, because you can see that we're redefining the animation fill mode backwards.
+
+104
+00:08:45,640 --> 00:08:54,300
+But interestingly, if I toggle this here, you can see that now these are being overridden by the small animation.
+
+105
+00:08:54,300 --> 00:09:01,880
+If I turn that off, this one is going to win once again and set it to fill mode back to none.
+
+106
+00:09:01,880 --> 00:09:06,700
+And if I turn it back on, the none gets overwritten.
+
+107
+00:09:06,700 --> 00:09:07,840
+So you get the idea.
+
+108
+00:09:07,840 --> 00:09:15,580
+Every time you make a responsive adjustment, you have to repeat yourself and redefine specific components of the animation properties.
+
+109
+00:09:37,840 --> 00:09:48,240
+And because this is always going to be exactly the same definition, we can bake that into our animation here.
+
+110
+00:09:48,240 --> 00:09:50,180
+And that's the comment that I left before.
+
+111
+00:09:50,180 --> 00:09:58,000
+You can see that you want to define the animation fill mode CSS property to the appropriate value that we've established is backwards.
+
+112
+00:09:58,280 --> 00:10:01,920
+And we can do that directly inside the animation shorthand.
+
+113
+00:10:02,040 --> 00:10:05,380
+So we have duration, keyframes, timing function and fill mode.
+
+114
+00:10:05,880 --> 00:10:15,200
+In other words, we can add here backwards, which means that anytime we use our animate slide top at the default or responsive breakpoint,
+
+115
+00:10:15,200 --> 00:10:18,500
+it is going to bake in that animation fill mode backwards.
+
+116
+00:10:18,500 --> 00:10:22,500
+And in turn, it means that I can get rid of that one.
+
+117
+00:10:22,500 --> 00:10:26,440
+And let's get rid of the small overrides that I had done for my example.
+
+118
+00:10:26,440 --> 00:10:30,800
+And we can get rid of the animation fill mode here as well.
+
+119
+00:10:30,800 --> 00:10:32,860
+And now the animation works.
+
+120
+00:10:33,040 --> 00:10:38,080
+We still have the redefinition just for debugging purposes on the small breakpoint.
+
+121
+00:10:38,200 --> 00:10:43,880
+But if I go way past the small breakpoint, you can see that, oh, this is still a problem.
+
+122
+00:10:43,880 --> 00:10:51,960
+So the problem is actually not related to the animation fill mode because now we are still baking that in.
+
+123
+00:10:51,960 --> 00:10:54,720
+You can see animation fill mode is set to backwards here.
+
+124
+00:10:55,100 --> 00:11:00,380
+The problem is our animation delay is still being reset to zero seconds.
+
+125
+00:11:00,820 --> 00:11:07,500
+And what is sad here is we cannot bake the animation delay inside the animation definition
+
+126
+00:11:07,500 --> 00:11:11,460
+because we want this to be changing every time we use this.
+
+127
+00:11:11,460 --> 00:11:13,380
+We want to be able to stagger our delays.
+
+128
+00:11:13,560 --> 00:11:15,140
+And so we can't hard code the value.
+
+129
+00:11:15,140 --> 00:11:20,240
+It would be pretty nice if we could pass a function with a value inside the animation property.
+
+130
+00:11:20,720 --> 00:11:26,440
+So do something like animate slide top 300ms or something like this.
+
+131
+00:11:26,560 --> 00:11:31,060
+But what we're going to do here is continue manually applying our animation delay.
+
+132
+00:11:31,460 --> 00:11:37,440
+This is kind of a tradeoff, but at least we've got rid of the animation fill mode backwards repetition.
+
+133
+00:11:37,440 --> 00:11:41,400
+But now if we wanted to redefine the animation at the small breakpoint,
+
+134
+00:11:41,560 --> 00:11:47,320
+we would unfortunately have to also redefine the animation delay like so.
+
+135
+00:11:47,620 --> 00:11:50,440
+And this is now going to work responsively.
+
+136
+00:11:50,920 --> 00:11:51,160
+All right.
+
+137
+00:11:51,200 --> 00:11:53,660
+I wanted to make sure this is super clear before we move on.
+
+138
+00:11:53,800 --> 00:12:00,960
+I am going to remove this small animate slide top and the small animation delay override.
+
+139
+00:12:00,960 --> 00:12:10,280
+And with that, we have a beautiful slide top animation and we are ready to move on to the next step.
+

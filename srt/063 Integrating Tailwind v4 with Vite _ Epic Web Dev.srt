@@ -1,0 +1,48 @@
+1
+00:00:00,400 --> 00:00:03,160
+Tailwind v4 can be installed in many different ways.
+
+2
+00:00:03,160 --> 00:00:07,720
+There is a post-tss plugin, there is a vt plugin, and a standalone CLI.
+
+3
+00:00:07,720 --> 00:00:11,840
+Now because in this workshop we're already using a vt app, we're going to install the
+
+4
+00:00:11,840 --> 00:00:15,960
+vt plugin and in this first segment you're going to go through the process of doing just
+
+5
+00:00:15,960 --> 00:00:16,960
+that.
+
+6
+00:00:16,960 --> 00:00:20,840
+The dependencies are already installed in this app, so we have Tailwind version 4 and
+
+7
+00:00:20,840 --> 00:00:22,340
+the Tailwind vt plugin.
+
+8
+00:00:22,340 --> 00:00:26,600
+And so what you're going to have to do is register the vt plugin in the vt config and
+
+9
+00:00:26,600 --> 00:00:30,840
+then import Tailwind CSS in the CSS file with the new syntax.
+
+10
+00:00:30,840 --> 00:00:34,820
+If you're using VS Code, you also want to make sure that you upgrade the version of the Tailwind
+
+11
+00:00:34,820 --> 00:00:36,320
+IntelliSense extension.
+
+12
+00:00:36,320 --> 00:00:38,240
+Alright, enough talking, let's get going.
+

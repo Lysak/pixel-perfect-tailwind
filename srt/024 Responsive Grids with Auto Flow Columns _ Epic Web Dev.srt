@@ -1,0 +1,160 @@
+1
+00:00:00,000 --> 00:00:01,520
+Okay, this one is pretty simple.
+
+2
+00:00:01,520 --> 00:00:04,720
+We want to change this flex container to a grid.
+
+3
+00:00:04,720 --> 00:00:09,240
+But before, I'm a little bit tired of this yellow, so I'll just refresh the UI until
+
+4
+00:00:09,240 --> 00:00:10,880
+I find a color that I enjoy.
+
+5
+00:00:10,880 --> 00:00:12,740
+Yeah, let's go with that purple.
+
+6
+00:00:12,740 --> 00:00:17,680
+So in the code, I will scroll down to the unordered list, which as you can see is defined as a
+
+7
+00:00:17,680 --> 00:00:19,640
+flex container that wraps.
+
+8
+00:00:19,640 --> 00:00:23,520
+And at the Excel, we want to change this to a grid.
+
+9
+00:00:23,520 --> 00:00:27,380
+By default, just having the grid class will set a one column grid.
+
+10
+00:00:27,380 --> 00:00:33,060
+So you can see that it's stacking on top and because it's size to auto, it gives all the
+
+11
+00:00:33,060 --> 00:00:36,720
+space left to the other side, the content.
+
+12
+00:00:36,720 --> 00:00:39,620
+Remember we want five columns and six rows.
+
+13
+00:00:39,620 --> 00:00:48,380
+So I will also add for the Excel break point, grid calls five and Excel grid rows six.
+
+14
+00:00:48,380 --> 00:00:50,680
+And that should look much better.
+
+15
+00:00:50,680 --> 00:00:51,980
+And it sure does.
+
+16
+00:00:51,980 --> 00:00:56,140
+And you know what, let's make it fun and turn the other grid lines on and maybe we
+
+17
+00:00:56,140 --> 00:00:58,020
+can remove the first grid.
+
+18
+00:00:58,020 --> 00:01:00,300
+So now we can clearly see what's happening.
+
+19
+00:01:00,300 --> 00:01:04,500
+Next we still have the problem where the tiles are flowing from left to right and from top
+
+20
+00:01:04,500 --> 00:01:05,460
+to bottom.
+
+21
+00:01:05,460 --> 00:01:10,140
+And we want to switch that from top to bottom first and then move from left to right.
+
+22
+00:01:10,140 --> 00:01:12,040
+And that is ridiculously easy.
+
+23
+00:01:12,040 --> 00:01:14,780
+We can do one more time for the Excel break point.
+
+24
+00:01:14,780 --> 00:01:21,280
+We want to change the auto flow of our grid from grid flow row to grid flow call for grid
+
+25
+00:01:21,980 --> 00:01:22,980
+columns.
+
+26
+00:01:22,980 --> 00:01:28,980
+And just like that, we now have top to bottom left to right flowing just like we want.
+
+27
+00:01:28,980 --> 00:01:33,420
+And I've put the grid lines here because now you understand that the grid is correctly
+
+28
+00:01:33,420 --> 00:01:35,340
+positioned with the correct gap.
+
+29
+00:01:35,340 --> 00:01:39,160
+But if I turn that off, it's a little bit off putting because there's that big gap.
+
+30
+00:01:39,160 --> 00:01:44,340
+And what happens is the last row is not filled because we don't have enough tiles, but this
+
+31
+00:01:44,340 --> 00:01:50,980
+will completely change when we start positioning specifically each logo in a specific cell to achieve
+
+32
+00:01:50,980 --> 00:01:53,300
+this art directed grid.
+
+33
+00:01:53,300 --> 00:01:55,160
+And that concludes this exercise.
+
+34
+00:01:55,160 --> 00:01:56,660
+We're definitely getting there.
+
+35
+00:01:56,660 --> 00:01:57,660
+Congratulations.
+
+36
+00:01:57,660 --> 00:01:57,980
+You're doing a great job.
+
+37
+00:01:57,980 --> 00:01:58,980
+Great job.
+
+38
+00:01:58,980 --> 00:01:59,980
+Great job.
+
+39
+00:01:59,980 --> 00:02:00,980
+Great job.
+
+40
+00:02:00,980 --> 00:02:02,160
+Great job.
+

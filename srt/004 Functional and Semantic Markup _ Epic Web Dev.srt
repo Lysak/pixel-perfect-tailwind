@@ -1,0 +1,248 @@
+1
+00:00:00,000 --> 00:00:02,560
+Alright, so I'm going to delete the placeholder paragraph.
+
+2
+00:00:02,560 --> 00:00:04,800
+So we have a completely empty page.
+
+3
+00:00:04,800 --> 00:00:06,400
+And we'll start by adding the logo.
+
+4
+00:00:06,600 --> 00:00:08,580
+So there is an existing asset for that.
+
+5
+00:00:08,860 --> 00:00:12,360
+So at the top of the file, I can import the named export
+
+6
+00:00:12,360 --> 00:00:15,380
+EpicStackLogo from logos slash logos.
+
+7
+00:00:15,380 --> 00:00:18,520
+And so this is a component that contains the logo SVG.
+
+8
+00:00:18,520 --> 00:00:20,140
+So we can render it here.
+
+9
+00:00:20,140 --> 00:00:22,360
+Epic EpicStackLogo.
+
+10
+00:00:23,320 --> 00:00:28,420
+And right now it's really big, which is why there's the suggestion to have a height and width of level 20.
+
+11
+00:00:28,420 --> 00:00:34,300
+So we can add a Tailwind class name and we could go width 20 and height 20, which works.
+
+12
+00:00:34,300 --> 00:00:40,080
+But when you want the same width and height, in other words, a square aspect ratio, you can use the size utility.
+
+13
+00:00:40,080 --> 00:00:45,540
+And this one will apply both the width and the height at the level 20, which is 80 pixels.
+
+14
+00:00:45,540 --> 00:00:48,220
+Alright, so I can remove all of these comments here.
+
+15
+00:00:48,220 --> 00:00:51,100
+Next, below the logo, we want our headline.
+
+16
+00:00:51,100 --> 00:00:53,100
+This is the main headline for the page.
+
+17
+00:00:53,100 --> 00:00:55,060
+So I'll have an h1 tag for it.
+
+18
+00:00:55,060 --> 00:00:58,020
+h1 the epic stack.
+
+19
+00:00:58,020 --> 00:00:58,820
+Beautiful.
+
+20
+00:00:58,820 --> 00:01:01,860
+And remember, we do not want to worry about the styles just yet.
+
+21
+00:01:01,860 --> 00:01:06,700
+Below the headline, we're going to have this paragraph of text that says check the getting started guide.
+
+22
+00:01:06,700 --> 00:01:12,340
+And getting started is going to be an anchor tag since it's probably going to link to the guide file.
+
+23
+00:01:12,340 --> 00:01:18,580
+So let's add a paragraph tag and I'm going to copy the text below here and paste that in.
+
+24
+00:01:18,580 --> 00:01:22,220
+And remember, we want getting started wrapped in an anchor tag.
+
+25
+00:01:22,220 --> 00:01:27,980
+So because of Tailwind's preflight, you cannot see the style difference, but this is a clickable link.
+
+26
+00:01:27,980 --> 00:01:29,100
+So we're in good shape.
+
+27
+00:01:29,100 --> 00:01:33,340
+And next we want the list of logos underneath, like this is the case here.
+
+28
+00:01:33,340 --> 00:01:39,380
+So this is going to be an unordered list since it's clearly a list of things.
+
+29
+00:01:39,380 --> 00:01:44,020
+And I don't think the order is really from a semantic perspective important.
+
+30
+00:01:44,020 --> 00:01:48,380
+And so inside the unordered list, each tile is going to be an li item.
+
+31
+00:01:48,380 --> 00:01:53,940
+We want to be able to click on it to go to the framework or library that is represented.
+
+32
+00:01:53,940 --> 00:01:56,580
+So inside the li will have an anchor tag.
+
+33
+00:01:56,580 --> 00:02:00,860
+And finally, inside the anchor tag, we'll have an image, which is the logo.
+
+34
+00:02:01,260 --> 00:02:03,460
+Let me delete the code for the previous step.
+
+35
+00:02:03,460 --> 00:02:07,700
+And we are going to import the logos, but let's quickly think about the markup.
+
+36
+00:02:07,700 --> 00:02:16,980
+We'll have an unordered list and then a series of li items with inside an anchor tag, which is going to go to the library URL.
+
+37
+00:02:16,980 --> 00:02:20,180
+And inside the anchor tag, we're going to have an image.
+
+38
+00:02:20,180 --> 00:02:25,540
+And basically, this li item is going to be repeated once for each logo tile.
+
+39
+00:02:25,540 --> 00:02:32,500
+So instead of repeating the markup, we are also going to import the logos from the same file here.
+
+40
+00:02:32,500 --> 00:02:36,660
+Logos, which remember is an array of items.
+
+41
+00:02:36,660 --> 00:02:41,860
+So inside the unordered list, we can map over the logos, logos.map.
+
+42
+00:02:41,860 --> 00:02:46,580
+And for each logo, we're going to render this li item.
+
+43
+00:02:46,580 --> 00:02:48,260
+All right, let me scroll down a bit.
+
+44
+00:02:48,260 --> 00:02:53,780
+And before I forget, I will add a key to each individual item for React.
+
+45
+00:02:53,780 --> 00:02:55,780
+And here we can access what's in logo.
+
+46
+00:02:55,780 --> 00:02:58,740
+And you can see there's an alt text, href, and src.
+
+47
+00:02:58,740 --> 00:03:02,580
+So let's use the href, which is very likely to be different for each tile.
+
+48
+00:03:02,580 --> 00:03:08,340
+And for the link here, we can send the user to logo.href once again.
+
+49
+00:03:08,340 --> 00:03:15,140
+The image is going to be another property of the logo object that we have, logo.src.
+
+50
+00:03:15,140 --> 00:03:20,660
+Perfect. And we can have the alt text to be logo.alt.
+
+51
+00:03:20,660 --> 00:03:22,420
+And so we should be in good shape.
+
+52
+00:03:22,420 --> 00:03:23,220
+Let's save this.
+
+53
+00:03:24,020 --> 00:03:25,780
+And there are all the logos.
+
+54
+00:03:25,780 --> 00:03:29,460
+But just like before, we have that problem where the logos are huge
+
+55
+00:03:29,460 --> 00:03:32,340
+because they are not constrained to a specific width.
+
+56
+00:03:32,340 --> 00:03:37,380
+And so to avoid the images being giant, we're going to add a class of width 16.
+
+57
+00:03:37,380 --> 00:03:39,780
+Not size 16, because they're not all square.
+
+58
+00:03:39,780 --> 00:03:45,460
+But here on the image tag, let's add a class name set to width 16.
+
+59
+00:03:46,020 --> 00:03:50,020
+Just so that once again, we're not being overwhelmed with the size of the images.
+
+60
+00:03:50,580 --> 00:03:53,700
+And so we have imported the logos, added the markup.
+
+61
+00:03:53,700 --> 00:03:59,300
+And with that, we have a semantic but yet unstyled markup we can work with.
+
+62
+00:03:59,300 --> 00:04:00,900
+And we're ready to move to the next step.
+

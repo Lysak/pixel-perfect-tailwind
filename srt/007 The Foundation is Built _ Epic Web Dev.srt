@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:01,600
+Well done, we're in good shape.
+
+2
+00:00:01,600 --> 00:00:06,300
+Well, actually, our website looks terrible, but we've laid the foundations to be doing
+
+3
+00:00:06,300 --> 00:00:12,040
+what we want, and it's recreates a pixel perfect or as much perfect as we can design
+
+4
+00:00:12,040 --> 00:00:12,900
+in Tailwind CSS.
+
+5
+00:00:13,300 --> 00:00:15,980
+I want you to take a break before moving to the next step.
+
+6
+00:00:16,240 --> 00:00:20,360
+If you can, get up, walk around, go outside, get some air, get some sun.
+
+7
+00:00:20,660 --> 00:00:24,240
+Taking breaks is an essential part of the learning and retaining process.
+
+8
+00:00:24,240 --> 00:00:28,820
+So go have a little break, drink some water, stretch your legs, stretch your arms, do whatever
+
+9
+00:00:28,820 --> 00:00:31,600
+you got to do, and I will see you in the next segment.
+

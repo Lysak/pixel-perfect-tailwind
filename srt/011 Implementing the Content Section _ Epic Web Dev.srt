@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:02,440
+Time has come to focus on the actual design.
+
+2
+00:00:02,440 --> 00:00:05,080
+We're going to dive in the content section here,
+
+3
+00:00:05,080 --> 00:00:07,480
+so the logo, heading and paragraph,
+
+4
+00:00:07,480 --> 00:00:10,920
+and start making things look as close as we can to the design.
+
+5
+00:00:10,920 --> 00:00:13,480
+As you can probably tell as I hover over things,
+
+6
+00:00:13,480 --> 00:00:14,920
+you can see the spacing.
+
+7
+00:00:14,920 --> 00:00:18,200
+It looks like we have some sort of container here,
+
+8
+00:00:18,200 --> 00:00:21,800
+and you probably might want to use grid or flexbox to achieve this.
+
+9
+00:00:21,800 --> 00:00:24,600
+So start by starting this content section container.
+
+10
+00:00:24,600 --> 00:00:28,280
+Remember we've wrapped these elements inside a div in the previous exercise
+
+11
+00:00:28,280 --> 00:00:34,200
+and then make sure that everything has the right size, font size, font weight, spacing, etc.
+
+12
+00:00:34,200 --> 00:00:38,200
+Good luck with that and I'll see you in the next video to show you how I would do this.
+

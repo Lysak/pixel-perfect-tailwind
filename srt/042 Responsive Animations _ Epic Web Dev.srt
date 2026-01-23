@@ -1,0 +1,192 @@
+1
+00:00:00,000 --> 00:00:04,640
+I am looking at the XL breakpoint here and the animations still slide up.
+
+2
+00:00:04,760 --> 00:00:08,180
+So we're going to create a new slide left keyframe animation
+
+3
+00:00:08,180 --> 00:00:10,380
+and replace that for the XL breakpoint.
+
+4
+00:00:10,780 --> 00:00:15,360
+In the Tailwind config where we've defined keyframes and animations for the slide top,
+
+5
+00:00:15,360 --> 00:00:19,020
+we're going to do exactly the same but for slide left.
+
+6
+00:00:19,560 --> 00:00:20,760
+Slide left.
+
+7
+00:00:21,060 --> 00:00:24,020
+And I will copy that because it's very, very similar.
+
+8
+00:00:24,320 --> 00:00:28,200
+And the only difference is we're going to translate the X axis.
+
+9
+00:00:28,200 --> 00:00:32,220
+And by translating X by 20 pixels, it's going to move it to the right.
+
+10
+00:00:32,440 --> 00:00:34,060
+And so that's exactly what we need.
+
+11
+00:00:34,160 --> 00:00:39,640
+And the same way here in the slide top, I will duplicate this and call that one slide left.
+
+12
+00:00:39,640 --> 00:00:45,160
+and it will consume the slide left keyframe animation and everything can remain the same.
+
+13
+00:00:45,400 --> 00:00:46,400
+That's pretty simple, right?
+
+14
+00:00:46,640 --> 00:00:50,600
+So now let's go and apply this slide left animation at the XL breakpoint.
+
+15
+00:00:50,920 --> 00:00:53,160
+And you can see there's a slide code change here.
+
+16
+00:00:53,160 --> 00:00:58,120
+Kelly, the coworker, has used the CLSX purely for organizational purposes.
+
+17
+00:00:58,200 --> 00:01:03,240
+So we're not actually merging complicated classes, but it's a nice pattern to be able to,
+
+18
+00:01:03,480 --> 00:01:08,280
+when you want to have different style concerns like this, to be organizing in different lines.
+
+19
+00:01:08,280 --> 00:01:10,240
+And you can add comments like animations.
+
+20
+00:01:10,720 --> 00:01:13,540
+And I'm introducing this pattern here because in the next lessons,
+
+21
+00:01:13,540 --> 00:01:15,160
+we're going to add more and more classes.
+
+22
+00:01:15,160 --> 00:01:20,360
+And it's kind of nice to organize things in different concerns, even if it all ends up
+
+23
+00:01:20,360 --> 00:01:23,320
+mashed together in the front end, just like if it was here.
+
+24
+00:01:23,320 --> 00:01:30,760
+So we have animate slide top and at the XL breakpoint, we want to use the new animate slide left.
+
+25
+00:01:31,320 --> 00:01:32,200
+And let's take a look.
+
+26
+00:01:32,200 --> 00:01:37,080
+As I refresh, you can see that now the logo animates to the left at the XL breakpoint.
+
+27
+00:01:37,080 --> 00:01:41,160
+But before that, it animates from the bottom to the top.
+
+28
+00:01:41,160 --> 00:01:45,080
+And I like that as the animation changes, it gets re-triggered.
+
+29
+00:01:45,080 --> 00:01:48,760
+So we can really preview it nicely by toggling the screen size like this.
+
+30
+00:01:49,400 --> 00:01:52,600
+So we're going to do the same for the heading and the paragraph.
+
+31
+00:01:52,600 --> 00:01:58,040
+And we have animate slide top and at the XL breakpoint, animate slide left.
+
+32
+00:01:58,040 --> 00:02:00,120
+I will intentionally leave it like this.
+
+33
+00:02:00,120 --> 00:02:04,600
+You can see the comments that hints at the delay that is probably now wiped out.
+
+34
+00:02:04,600 --> 00:02:05,400
+So let's try.
+
+35
+00:02:06,360 --> 00:02:11,000
+And you can see that it slides to the left, but we have lost the animation delay.
+
+36
+00:02:11,000 --> 00:02:14,120
+Hopefully you understand why, as we talked about it in the previous lesson.
+
+37
+00:02:14,120 --> 00:02:20,040
+So we're going to re-unfortunately define this at the XL breakpoint.
+
+38
+00:02:20,600 --> 00:02:26,120
+And so now we have our slide left happening and we just have to do the final one.
+
+39
+00:02:26,120 --> 00:02:29,320
+Let me get rid of the comment and there is nothing new here.
+
+40
+00:02:29,320 --> 00:02:30,360
+So I'll go fairly quick.
+
+41
+00:02:31,000 --> 00:02:32,440
+We'll do exactly the same.
+
+42
+00:02:32,440 --> 00:02:39,400
+I'll copy this in my clipboard and then go XL animate slide left and XL.
+
+43
+00:02:39,400 --> 00:02:42,680
+And we're going to redefine the animation delay of 0.8.
+
+44
+00:02:42,680 --> 00:02:47,560
+And with that, we have our beautiful slide left animation,
+
+45
+00:02:48,600 --> 00:02:51,800
+which is untouched for smaller screen sizes.
+
+46
+00:02:51,800 --> 00:02:54,200
+But as soon as we reach the XL breakpoint,
+
+47
+00:02:54,200 --> 00:02:57,240
+we switch to this slide left instead.
+
+48
+00:02:57,240 --> 00:02:59,480
+Very cool.
+

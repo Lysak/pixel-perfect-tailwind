@@ -1,0 +1,88 @@
+1
+00:00:00,000 --> 00:00:10,240
+Alright, so like I did before, I will copy the actual JavaScript object here, and in the CSS file, I'm going to copy it below here and just comment that out.
+
+2
+00:00:10,240 --> 00:00:14,340
+And so we want to define the font size and then the line height.
+
+3
+00:00:14,340 --> 00:00:31,400
+So let's start with the font size, dash dash font size, and I don't know why it adds all these little extra dashes when I autocomplete, but we want to have a font size 4.5XL and set it to 2.625rem.
+
+4
+00:00:31,400 --> 00:00:37,680
+Now let's look in app.tsx for a 4.5XL class, and it does not look like it's working.
+
+5
+00:00:37,680 --> 00:00:42,680
+You can see the 4XL is working, 4.5XL is not working.
+
+6
+00:00:42,680 --> 00:00:48,820
+And this is because of that period here, 4.5XL, which is freaking out the CSS variable.
+
+7
+00:00:48,820 --> 00:00:52,040
+You can see even the syntax highlighting is glitching.
+
+8
+00:00:52,040 --> 00:01:01,720
+And so this might change, but right now a way to work around this is to use an underscore instead of the period, and this will then be replaced with a period.
+
+9
+00:01:01,720 --> 00:01:13,260
+So if I save it like that, and now inspect my 4.5XL class once again, you can see that it has created the right class name, but is using the underscore CSS variable.
+
+10
+00:01:13,260 --> 00:01:15,600
+And so the font size is set right.
+
+11
+00:01:22,040 --> 00:01:37,560
+And then, and then sort of like a BAM modifier, append dash dash line height, and we can set that to 1.15.
+
+12
+00:01:37,560 --> 00:01:38,720
+So now check this out.
+
+13
+00:01:38,720 --> 00:01:43,160
+We are going to inspect both of these in the app.tsx.
+
+14
+00:01:43,160 --> 00:01:51,280
+And I want you to notice that the 5.5XL will just have the font size, but the 4.5XL will also have the line height.
+
+15
+00:01:52,040 --> 00:01:55,720
+So if you want to see the 5.5XL first, there is only the font size here.
+
+16
+00:01:55,720 --> 00:02:02,000
+And now let's look at the 4.5, and you can see that the font size and the line height are defined together.
+
+17
+00:02:02,000 --> 00:02:08,680
+So this kind of funky BAM modifier like naming is how you pass the line height to the font size.
+
+18
+00:02:08,680 --> 00:02:14,320
+And Copilot is going to give us the same for 5.5XL, line height of 1.
+
+19
+00:02:14,320 --> 00:02:15,680
+Thank you very much.
+
+20
+00:02:15,680 --> 00:02:18,720
+And we are done.
+
+21
+00:02:18,720 --> 00:02:20,720
+For this segment that is, there is still more to come.
+
+22
+00:02:20,720 --> 00:02:21,240
+
+

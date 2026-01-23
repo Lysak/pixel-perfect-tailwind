@@ -1,0 +1,8 @@
+1
+00:00:00,000 --> 00:00:05,920
+Another quick segment, what you need to do here is align the gap of the child grid with the gap of the parent grid
+
+2
+00:00:05,920 --> 00:00:09,600
+and you will see that everything will suddenly snap and align super nicely.
+

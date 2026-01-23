@@ -1,0 +1,156 @@
+1
+00:00:00,000 --> 00:00:02,420
+Alright, so we have a fair bit to port over.
+
+2
+00:00:02,420 --> 00:00:08,440
+We want to port the keyframes, there are four of them, and then the matching animations for them.
+
+3
+00:00:08,440 --> 00:00:16,840
+So I'll copy that and then in here I will paste all of that like I usually do so we can keep track of what we're implementing.
+
+4
+00:00:16,840 --> 00:00:46,840
+If you've looked at the link with the Tailwind CSS default theme with all the CSS variables, you'll see that the keyframe animations are defined as just regular keyframes inside this add-on-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one-one.
+
+5
+00:00:46,840 --> 00:00:48,840
+So that's going to do the rest for us.
+
+6
+00:00:48,840 --> 00:00:50,840
+So the next one should be fade-in.
+
+7
+00:00:50,840 --> 00:00:53,840
+Come on, there we go.
+
+8
+00:00:53,840 --> 00:00:56,840
+Fade-in, that looks also correct.
+
+9
+00:00:56,840 --> 00:00:58,840
+And then slide-left.
+
+10
+00:00:58,840 --> 00:01:01,840
+At this point I'm blindly believing what it does.
+
+11
+00:01:01,840 --> 00:01:05,840
+But it looks actually pretty decent.
+
+12
+00:01:05,840 --> 00:01:13,840
+So if you look at this, this is the CSS syntax equivalent of what we had done in the JavaScript config.
+
+13
+00:01:13,840 --> 00:01:15,840
+And that looks pretty correct to me.
+
+14
+00:01:15,840 --> 00:01:18,840
+I will go and delete all of that.
+
+15
+00:01:18,840 --> 00:01:21,840
+And the next thing we want to do is the animations.
+
+16
+00:01:21,840 --> 00:01:25,840
+So here once again it's going to be with CSS variables.
+
+17
+00:01:25,840 --> 00:01:31,840
+So maybe I'll do it above here so it kind of looks really nice along the other variables.
+
+18
+00:01:31,840 --> 00:01:33,840
+Dash dash animate.
+
+19
+00:01:33,840 --> 00:01:35,840
+And I think that Copilot can work out what we want.
+
+20
+00:01:35,840 --> 00:01:41,840
+The role reveal might not work the way we think just because of the CSS variable here.
+
+21
+00:01:41,840 --> 00:01:45,840
+But the others should be pretty straightforward.
+
+22
+00:01:45,840 --> 00:01:48,840
+I like what I see.
+
+23
+00:01:48,840 --> 00:01:53,840
+So Copilot did most of the work for me and it might be wrong, but I think this is correct.
+
+24
+00:01:53,840 --> 00:01:59,840
+So we need to import the easing's CSS variables from open props easing.
+
+25
+00:01:59,840 --> 00:02:09,840
+So I can go at import open props slash easing, which is another little CSS package that will contain the CSS variables.
+
+26
+00:02:09,840 --> 00:02:16,840
+And what I really like about this CSS config is this is all standard CSS, except maybe this add theme directive.
+
+27
+00:02:16,840 --> 00:02:19,840
+But it just looks so nice and so simple.
+
+28
+00:02:19,840 --> 00:02:25,840
+And I think that people that really enjoy CSS are going to enjoy Tailwind version for a whole lot.
+
+29
+00:02:25,840 --> 00:02:40,840
+So with all that we
+
+30
+00:02:55,840 --> 00:03:01,840
+we have brought back support for absolutely everything in our theme configuration
+
+31
+00:03:25,840 --> 00:03:27,840
+It's just simplifies so many things.
+
+32
+00:03:27,840 --> 00:03:30,840
+You don't have to tell it where you are going to use Tailwind classes.
+
+33
+00:03:30,840 --> 00:03:36,840
+It just works with so much less setup.
+
+34
+00:04:00,840 --> 00:04:03,840
+You don't have to tell it where you are going to use Tailwind CSS version 4.
+
+35
+00:04:03,840 --> 00:04:04,840
+It's just a little fresh and it all works.
+
+36
+00:04:04,840 --> 00:04:05,840
+Fantastic.
+
+37
+00:04:05,840 --> 00:04:09,840
+I hope that gets you really excited for Tailwind CSS version 4 and that you now feel comfortable
+
+38
+00:04:09,840 --> 00:04:11,840
+using Tailwind CSS 4 in your projects.
+
+39
+00:04:11,840 --> 00:04:13,070
+
+

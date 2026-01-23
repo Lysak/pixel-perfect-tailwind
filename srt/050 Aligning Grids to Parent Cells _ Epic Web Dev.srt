@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:03,480
+CSS subgrid is a pretty tricky concept to wrap your brain around.
+
+2
+00:00:03,480 --> 00:00:08,680
+The ability for a grid to lock and align with its parent's grid cells is pretty cool.
+
+3
+00:00:08,680 --> 00:00:11,960
+It's kind of hard to find a good example where this is useful,
+
+4
+00:00:11,960 --> 00:00:15,440
+but I think this specific design has the perfect use case.
+
+5
+00:00:15,440 --> 00:00:17,600
+So strap in, we're gonna have some fun.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:02,340
+Great job on completing this subgrid exercise.
+
+2
+00:00:02,340 --> 00:00:06,880
+We're going to take a break now before our final exercise of the workshop.
+
+3
+00:00:06,880 --> 00:00:09,920
+We're going to take everything that we've built in the JavaScript file
+
+4
+00:00:09,920 --> 00:00:15,200
+and move this to Tailwind CSS version 4 in the theme configuration in CSS.
+
+5
+00:00:15,200 --> 00:00:18,800
+This is going to be pretty cool. Enjoy the break and I'll see you after that.
+

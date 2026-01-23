@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:04,560
+As of right now, the page we built actually looks pretty decent at all screen sizes.
+
+2
+00:00:04,560 --> 00:00:09,120
+If I make the screen wider, you can see that because we've used this max width container,
+
+3
+00:00:09,120 --> 00:00:12,880
+it would pass for a pretty decent desktop website as well.
+
+4
+00:00:12,880 --> 00:00:18,260
+However, the designers have provided very specific changes in font sizes, spacing, and
+
+5
+00:00:18,260 --> 00:00:23,180
+all sorts of little details at different breakpoints, and we need to make sure that now we implement
+
+6
+00:00:23,180 --> 00:00:25,820
+those with as much precision as possible.
+
+7
+00:00:25,820 --> 00:00:30,500
+This exercise is all about identifying all these little changes provided by the designers,
+
+8
+00:00:30,500 --> 00:00:35,160
+it's going to require attention to details, and the dev mode tools in Figma are going to
+
+9
+00:00:35,160 --> 00:00:36,500
+come really handy.
+
+10
+00:00:36,500 --> 00:00:37,500
+Best of luck.
+

@@ -1,0 +1,128 @@
+1
+00:00:00,000 --> 00:00:03,980
+Alright, so we already have Tailwind CSS and the VIT plugin in our dependencies.
+
+2
+00:00:03,980 --> 00:00:07,880
+You can see here Tailwind CSS VIT plugin and Tailwind CSS.
+
+3
+00:00:07,880 --> 00:00:14,220
+And so all we have to do is in the VIT config, import this VIT plugin and register it in the plugins array.
+
+4
+00:00:14,220 --> 00:00:18,640
+So I will go in the VIT config.ts and here I will import,
+
+5
+00:00:18,640 --> 00:00:26,400
+I can name it whatever I want, Tailwind CSS plugin from at Tailwind CSS slash VIT.
+
+6
+00:00:26,400 --> 00:00:32,080
+And then here after React, I'm going to register the Tailwind CSS plugin.
+
+7
+00:00:32,080 --> 00:00:34,960
+Obviously the name here needs to match the import.
+
+8
+00:00:34,960 --> 00:00:41,760
+Now Tailwind is registered and the last step we need to do is update how we register Tailwind in the CSS file.
+
+9
+00:00:41,760 --> 00:00:48,560
+Instead of having the three at Tailwind directives, we just at import Tailwind CSS and that's it.
+
+10
+00:00:48,560 --> 00:00:54,960
+So in the .css file, Tailwind.css, instead of these three directives that we have,
+
+11
+00:00:54,960 --> 00:01:02,720
+we are going to have a CSS import and then import Tailwind CSS and that is it.
+
+12
+00:01:02,720 --> 00:01:08,720
+Now we actually are going to break things like this and you can see we have a problem with PostCSS.
+
+13
+00:01:08,720 --> 00:01:15,440
+So what happens is the VIT plugin does not use PostCSS, but we still have a PostCSS config file in our project,
+
+14
+00:01:15,440 --> 00:01:18,480
+which is trying to register the Tailwind CSS plugin.
+
+15
+00:01:18,480 --> 00:01:26,720
+So if I open the file tree here, we need to get rid of this PostCSS config, which is not making sense anymore.
+
+16
+00:01:26,720 --> 00:01:28,160
+So I will delete that.
+
+17
+00:01:29,680 --> 00:01:33,520
+And all right, so it looks like it's working, but it's not working.
+
+18
+00:01:33,520 --> 00:01:36,560
+And this is completely normal and it's a great sign.
+
+19
+00:01:36,560 --> 00:01:42,960
+So if you think about it, what's happening is the default CSS classes from Tailwind are working,
+
+20
+00:01:42,960 --> 00:01:48,480
+but anything that is custom that we've defined in the config file, like the background color,
+
+21
+00:01:48,480 --> 00:01:54,480
+the text color, the font family, all of this is gone because it's not yet supported in Tailwind
+
+22
+00:01:54,480 --> 00:01:56,640
+version 4 at the time of this recording.
+
+23
+00:01:56,640 --> 00:02:00,400
+Eventually, Tailwind CSS version 4 will support the JavaScript config file.
+
+24
+00:02:00,400 --> 00:02:02,160
+So all of this should be working.
+
+25
+00:02:02,160 --> 00:02:08,400
+But right now, as Tailwind CSS is still in alpha, there is no support for the JavaScript config file.
+
+26
+00:02:30,400 --> 00:02:34,560
+This might change by the time Tailwind CSS version 4 stable is there.
+
+27
+00:02:34,560 --> 00:02:42,480
+But right now, you need to be using the pre-release version of the IntelliSense extension.
+
+28
+00:02:42,480 --> 00:02:47,120
+You can see here, I'm using pre-release, which is working with Tailwind CSS version 4,
+
+29
+00:02:47,120 --> 00:02:49,920
+where the normal release one is not just yet.
+
+30
+00:02:49,920 --> 00:02:51,680
+But I'm sure this will go away.
+
+31
+00:02:51,680 --> 00:02:55,520
+But in case you're watching this before Tailwind 4 is out, you might want to do this.
+
+32
+00:02:55,520 --> 00:03:05,520
+And with that, let's move on to the next step.
+

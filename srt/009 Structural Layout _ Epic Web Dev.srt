@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:02,640
+All right, let's start with the structural layout of our page.
+
+2
+00:00:02,640 --> 00:00:07,080
+As you can see in the instructions here, we need to have two div wrappers.
+
+3
+00:00:07,600 --> 00:00:13,540
+And this references to the container wrapper and then the common layout wrapper that we discussed just before.
+
+4
+00:00:13,540 --> 00:00:18,640
+So here you're going to create these two wrapping div to create the layout desired.
+
+5
+00:00:18,640 --> 00:00:26,780
+And then make sure that our content section, which is the logo, heading and paragraph, is one common child of this layout wrapper.
+
+6
+00:00:26,780 --> 00:00:32,580
+Once you've done that and it's set up properly, we'll be able to focus on finally starting to style things the way we want.
+
