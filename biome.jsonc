@@ -66,7 +66,8 @@
   },
   "css": {
     "parser": {
-      "allowWrongLineComments": true
+      "allowWrongLineComments": true,
+      "tailwindDirectives": true
     },
     "linter": {
       "enabled": true
