@@ -17,10 +17,13 @@ export default function App() {
             guide file for how to get your project off the ground!
           </p>
         </div>
-        <ul>
+        <ul className="flex max-w-3xl flex-wrap justify-center gap-2">
           {logos.map((logo) => (
             <li key={logo.href}>
-              <a href={logo.href}>
+              <a
+                href={logo.href}
+                className="grid size-20 place-items-center rounded-2xl bg-highlight/7 p-4"
+              >
                 <img className="w-16" src={logo.src} alt={logo.alt} />
               </a>
             </li>
