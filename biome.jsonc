@@ -34,7 +34,7 @@
       },
       "nursery": {
         "useSortedClasses": {
-          "level": "error",
+          "level": "warn",
           "fix": "safe",
           "options": {
             "attributes": ["className", "class"],
