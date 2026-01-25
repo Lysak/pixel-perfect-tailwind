@@ -1,3 +1,4 @@
+import type React from 'react'
 import { EpicStackLogo, logos } from './logos/logos'
 
 function clsx(...classes: string[]) {
@@ -25,11 +26,11 @@ export default function App() {
     <div className="grid min-h-dvh place-items-center px-4 py-16">
       <div className="grid place-items-center gap-12 sm:gap-16 xl:grid-cols-[auto_1fr] xl:gap-24">
         <div className="flex max-w-md flex-col items-center text-center xl:order-2 xl:items-start xl:text-left">
-          <EpicStackLogo className="size-20 animate-slide-top xl:animate-slide-left" />
-          <h1 className="mt-6 animate-slide-top font-medium text-4xl [animation-delay:0.3s] sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl xl:animate-slide-left xl:[animation-delay:0.3s]">
+          <EpicStackLogo className="size-20 animate-slide-top xl:animate-slide-left xl:[animation-delay:0.5s]" />
+          <h1 className="mt-6 animate-slide-top font-medium text-4xl [animation-delay:0.3s] sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl xl:animate-slide-left xl:[animation-delay:0.8s]">
             The <span className="text-highlight">Epic</span> Stack
           </h1>
-          <p className="mt-4 animate-slide-top text-slate-600 [animation-delay:0.8s] sm:text-lg md:mt-6 lg:text-xl xl:animate-slide-left xl:[animation-delay:0.8s]">
+          <p className="mt-4 animate-slide-top text-slate-600 [animation-delay:0.8s] sm:text-lg md:mt-6 lg:text-xl xl:animate-slide-left xl:[animation-delay:1.3s]">
             Check the{' '}
             <a
               href="#"
@@ -41,13 +42,15 @@ export default function App() {
           </p>
         </div>
         <ul className="flex max-w-3xl flex-wrap justify-center gap-2 sm:gap-4 xl:grid xl:grid-flow-col xl:grid-cols-5 xl:grid-rows-6">
-          {logos.map((logo) => (
+          {logos.map((logo, index) => (
             <li
               key={logo.href}
+              style={{ '--loop-index': index } as React.CSSProperties}
               className={clsx(
                 columnClasses[logo.column],
                 rowClasses[logo.row],
                 'motion-safe:animate-roll-reveal motion-reduce:animate-fade-in',
+                'motion-safe:[animation-delay:calc(0.07s*var(--loop-index))]',
               )}
             >
               <a
