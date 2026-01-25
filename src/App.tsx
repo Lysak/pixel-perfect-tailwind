@@ -25,11 +25,11 @@ export default function App() {
     <div className="grid min-h-dvh place-items-center px-4 py-16">
       <div className="grid place-items-center gap-12 sm:gap-16 xl:grid-cols-[auto_1fr] xl:gap-24">
         <div className="flex max-w-md flex-col items-center text-center xl:order-2 xl:items-start xl:text-left">
-          <EpicStackLogo className="size-20" />
-          <h1 className="mt-6 font-medium text-4xl sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl">
+          <EpicStackLogo className="size-20 animate-slide-top xl:animate-slide-left" />
+          <h1 className="mt-6 animate-slide-top font-medium text-4xl [animation-delay:0.3s] sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl xl:animate-slide-left xl:[animation-delay:0.3s]">
             The <span className="text-highlight">Epic</span> Stack
           </h1>
-          <p className="mt-4 text-slate-600 sm:text-lg md:mt-6 lg:text-xl">
+          <p className="mt-4 animate-slide-top text-slate-600 [animation-delay:0.8s] sm:text-lg md:mt-6 lg:text-xl xl:animate-slide-left xl:[animation-delay:0.8s]">
             Check the{' '}
             <a
               href="#"
@@ -44,7 +44,11 @@ export default function App() {
           {logos.map((logo) => (
             <li
               key={logo.href}
-              className={clsx(columnClasses[logo.column], rowClasses[logo.row])}
+              className={clsx(
+                columnClasses[logo.column],
+                rowClasses[logo.row],
+                'motion-safe:animate-roll-reveal motion-reduce:animate-fade-in',
+              )}
             >
               <a
                 href={logo.href}
