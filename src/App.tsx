@@ -24,13 +24,13 @@ const rowClasses: Record<(typeof logos)[number]['row'], string> = {
 export default function App() {
   return (
     <div className="grid min-h-dvh place-items-center px-4 py-16">
-      <div className="grid place-items-center gap-12 sm:gap-16 xl:grid-cols-[auto_1fr] xl:gap-24">
-        <div className="flex max-w-md flex-col items-center text-center xl:order-2 xl:items-start xl:text-left">
+      <div className="grid place-items-center gap-12 sm:gap-16 xl:max-w-7xl xl:grid-cols-[auto_1fr] xl:gap-x-24 xl:gap-y-4">
+        <div className="flex max-w-md flex-col items-center text-center xl:col-start-2 xl:row-span-2 xl:row-start-3 xl:grid xl:max-w-none xl:grid-cols-[auto_1fr] xl:grid-rows-subgrid xl:gap-4 xl:text-left">
           <EpicStackLogo className="size-20 animate-slide-top xl:animate-slide-left xl:[animation-delay:0.5s]" />
-          <h1 className="mt-6 animate-slide-top font-medium text-4xl [animation-delay:0.3s] sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl xl:animate-slide-left xl:[animation-delay:0.8s]">
+          <h1 className="mt-6 animate-slide-top font-medium text-4xl [animation-delay:0.3s] sm:text-4.5xl md:mt-8 md:text-5xl lg:text-5.5xl xl:mt-0 xl:animate-slide-left xl:[animation-delay:0.8s]">
             The <span className="text-highlight">Epic</span> Stack
           </h1>
-          <p className="mt-4 animate-slide-top text-slate-600 [animation-delay:0.8s] sm:text-lg md:mt-6 lg:text-xl xl:animate-slide-left xl:[animation-delay:1.3s]">
+          <p className="mt-4 animate-slide-top text-slate-600 [animation-delay:0.8s] sm:text-lg md:mt-6 lg:text-xl xl:col-span-2 xl:mt-0 xl:animate-slide-left xl:[animation-delay:1.3s]">
             Check the{' '}
             <a
               href="#"
@@ -41,7 +41,7 @@ export default function App() {
             guide file for how to get your project off the ground!
           </p>
         </div>
-        <ul className="flex max-w-3xl flex-wrap justify-center gap-2 sm:gap-4 xl:grid xl:grid-flow-col xl:grid-cols-5 xl:grid-rows-6">
+        <ul className="flex max-w-3xl flex-wrap justify-center gap-2 sm:gap-4 xl:row-span-6 xl:grid xl:grid-flow-col xl:grid-cols-5 xl:grid-rows-subgrid">
           {logos.map((logo, index) => (
             <li
               key={logo.href}
