@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.3.11/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.3.12/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -82,13 +82,7 @@
   },
   "overrides": [
     {
-      "includes": [
-        "**",
-        "!**/vite.config.d.ts",
-        "!**/tailwind.config.d.ts",
-        "!**/vite.config.js",
-        "!**/tailwind.config.js"
-      ],
+      "includes": ["**", "!**/vite.config.d.ts", "!**/vite.config.js"],
       "linter": {
         "rules": {
           "correctness": {
